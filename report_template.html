@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Offline and locked down: no network requests of any kind; only this file's own inline CSS/JS runs. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Campus Customs Vendor Desk: Performance, Cost &amp; Security Analysis</title>
+<style>
+:root {
+  color-scheme: light;
+  --navy-900: #0d1b3e; --navy-800: #14275a; --navy-700: #1d3577;
+  --ink: #13203d; --ink-2: #44506b; --ink-3: #6b7590;
+  --surface: #ffffff; --page: #f3f5fb; --line: #e3e7f2; --line-2: #eef1f8;
+  --s-blue: #3b5bb5; --s-teal: #0f9b8e; --s-purple: #8b7fd1; --s-orange: #d9622b;
+  --good: #1f8a4c; --good-bg: #e7f6ed; --bad: #c8372d; --bad-bg: #fdecea; --warn: #b8660b; --warn-bg: #fff3e2;
+  --info-bg: #eef0fd;
+  --radius: 14px; --shadow: 0 1px 2px rgba(13,27,62,.06), 0 6px 24px rgba(13,27,62,.07);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+       color: var(--ink); background: var(--page); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+.num { font-variant-numeric: tabular-nums; }
+
+/* Hero */
+header.hero { background: radial-gradient(1200px 400px at 85% -10%, rgba(139,127,209,.45), transparent 60%),
+              radial-gradient(900px 380px at 0% 110%, rgba(15,155,142,.35), transparent 60%),
+              linear-gradient(135deg, var(--navy-900), var(--navy-700)); color: #fff; padding: 44px 0 34px; }
+.hero .eyebrow { letter-spacing: .14em; text-transform: uppercase; font-size: 12px; opacity: .8; font-weight: 600; }
+.hero h1 { font-size: clamp(26px, 4vw, 40px); line-height: 1.15; margin: 8px 0 10px; font-weight: 750; letter-spacing: -.01em; }
+.hero p.lede { max-width: 760px; margin: 0 0 24px; color: #d9def0; font-size: 16px; }
+.hero-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.hero-stat { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); border-radius: var(--radius); padding: 16px 18px;
+             backdrop-filter: blur(4px); }
+.hero-stat .v { font-size: 30px; font-weight: 750; letter-spacing: -.02em; }
+.hero-stat .l { color: #cdd4ec; font-size: 13px; }
+nav.toc { position: sticky; top: 0; z-index: 5; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+nav.toc .wrap { display: flex; gap: 6px; overflow-x: auto; padding: 10px 20px; scrollbar-width: none; }
+nav.toc a { white-space: nowrap; text-decoration: none; color: var(--ink-2); font-weight: 600; font-size: 13px; padding: 6px 12px; border-radius: 999px; }
+nav.toc a:hover, nav.toc a:focus { background: var(--info-bg); color: var(--navy-700); outline: none; }
+
+/* Sections */
+section.block { padding: 40px 0 8px; }
+.sec-head { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+.sec-num { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: #fff; font-weight: 750; flex: none;
+           background: linear-gradient(135deg, var(--s-blue), var(--s-purple)); box-shadow: var(--shadow); }
+.sec-head h2 { margin: 0; font-size: clamp(20px, 2.6vw, 26px); letter-spacing: -.01em; }
+.sec-sub { color: var(--ink-2); margin: 0 0 20px 54px; max-width: 820px; }
+.grid { display: grid; gap: 16px; }
+.g4 { grid-template-columns: repeat(4, 1fr); } .g3 { grid-template-columns: repeat(3, 1fr); } .g2 { grid-template-columns: repeat(2, 1fr); }
+.card { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px; border: 1px solid var(--line-2); min-width: 0; }
+.card h3 { margin: 0 0 4px; font-size: 16px; }
+.card .cap { color: var(--ink-3); font-size: 13px; margin: 0 0 14px; }
+.metric { position: relative; overflow: hidden; }
+.metric::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--accent, var(--s-blue)); }
+.metric .k { display: flex; align-items: center; gap: 8px; color: var(--ink-2); font-size: 13px; font-weight: 600; }
+.metric .v { font-size: 28px; font-weight: 760; letter-spacing: -.02em; margin-top: 4px; }
+.metric .s { color: var(--ink-3); font-size: 12.5px; margin-top: 2px; }
+.icon { width: 18px; height: 18px; flex: none; }
+.good-t { color: var(--good); } .bad-t { color: var(--bad); } .warn-t { color: var(--warn); }
+
+/* Before/after metric rows */
+.ba { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 0; }
+.ba > div { padding: 12px 14px; border-bottom: 1px solid var(--line-2); display: flex; align-items: center; gap: 8px; }
+.ba .h { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); font-weight: 700; }
+.ba .val { font-size: 22px; font-weight: 750; }
+.pill { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 3px 9px; white-space: nowrap; }
+.pill.good { background: var(--good-bg); color: var(--good); } .pill.bad { background: var(--bad-bg); color: var(--bad); }
+.pill.warn { background: var(--warn-bg); color: var(--warn); } .pill.info { background: var(--info-bg); color: var(--navy-700); }
+.pill.mute { background: var(--line-2); color: var(--ink-2); }
+
+/* Bar charts (HTML/CSS so they reflow on phones) */
+.chart { margin-top: 6px; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: var(--ink-2); margin: 0 0 10px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.bars { display: grid; grid-template-columns: minmax(90px, 30%) 1fr; column-gap: 12px; row-gap: 8px; align-items: center; }
+.ticks span { min-width: 0; }
+.bars .lab { font-size: 13px; color: var(--ink-2); text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.track { position: relative; display: flex; flex-direction: column; gap: 2px;
+         background-image: repeating-linear-gradient(90deg, var(--line-2) 0 1px, transparent 1px 25%); background-size: 100% 100%; padding: 2px 0; }
+.bar { height: 18px; border-radius: 0 4px 4px 0; min-width: 2px; position: relative; cursor: default; transition: filter .15s; display: flex; align-items: center; }
+.bar:hover, .bar:focus { filter: brightness(1.1); outline: none; }
+.bar .bv { position: absolute; left: calc(100% + 6px); font-size: 12px; color: var(--ink); white-space: nowrap; font-weight: 650; }
+.bars.big .bar { height: 30px; }
+.axis { display: grid; grid-template-columns: minmax(90px, 30%) 1fr; column-gap: 12px; margin-top: 4px; }
+.axis .ticks { display: flex; justify-content: space-between; font-size: 11px; color: var(--ink-3); }
+.axis .unit { grid-column: 2; font-size: 11px; color: var(--ink-3); text-align: center; margin-top: 2px; }
+.stack { display: flex; height: 30px; border-radius: 0 4px 4px 0; overflow: hidden; gap: 2px; background: var(--surface); }
+.stack .seg { height: 100%; min-width: 2px; cursor: default; }
+.stack .seg:hover, .stack .seg:focus { filter: brightness(1.12); outline: none; }
+
+/* Tables */
+.tbl-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th, td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--line-2); vertical-align: top; }
+th { background: #f7f8fd; color: var(--ink-2); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; position: sticky; top: 0; white-space: nowrap; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr:hover td { background: #fafbff; }
+tr.row-fixed td:first-child { box-shadow: inset 4px 0 0 var(--good); }
+tr.row-bad td:first-child { box-shadow: inset 4px 0 0 var(--bad); }
+td .reason { color: var(--ink-2); min-width: 240px; display: block; }
+.doc { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; white-space: nowrap; }
+
+/* Callouts & details */
+.callout { border-radius: 12px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start; font-size: 14px; }
+.callout.good { background: var(--good-bg); } .callout.bad { background: var(--bad-bg); } .callout.warn { background: var(--warn-bg); } .callout.info { background: var(--info-bg); }
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 0 16px; margin-top: 12px; }
+details summary { cursor: pointer; padding: 12px 0; font-weight: 650; color: var(--navy-700); list-style: none; display: flex; align-items: center; gap: 8px; }
+details summary::-webkit-details-marker { display: none; }
+details summary::before { content: "+"; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 6px; background: var(--info-bg); font-weight: 800; }
+details[open] summary::before { content: "−"; }
+details .body { padding: 0 0 14px; color: var(--ink-2); font-size: 14px; }
+details .body p { margin: 0 0 8px; }
+ul.tight { margin: 6px 0; padding-left: 20px; } ul.tight li { margin: 3px 0; }
+
+/* Red team & recommendation */
+.rt { border-top: 4px solid var(--s-orange); }
+.rt h3 { font-size: 17px; }
+.kv { display: grid; grid-template-columns: 120px 1fr; gap: 6px 12px; font-size: 13.5px; margin: 10px 0; }
+.kv .k { color: var(--ink-3); font-weight: 650; }
+.outcome { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+.outcome > div { border-radius: 10px; padding: 12px; font-size: 13.5px; }
+.verdict { background: linear-gradient(135deg, var(--navy-900), var(--navy-700) 60%, #3a3b8f); color: #fff; border-radius: 18px; padding: 26px 28px; box-shadow: var(--shadow); }
+.verdict h3 { margin: 0 0 6px; font-size: 22px; } .verdict p { color: #dfe4f5; margin: 0 0 10px; }
+.verdict .badge { display: inline-block; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.25); border-radius: 999px; padding: 4px 12px; font-weight: 700; font-size: 13px; margin-bottom: 10px; }
+footer { color: var(--ink-3); font-size: 12.5px; padding: 30px 0 50px; }
+
+/* Tooltip */
+#tip { position: fixed; z-index: 50; pointer-events: none; background: var(--navy-900); color: #fff; font-size: 12.5px; line-height: 1.4;
+       padding: 8px 10px; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.25); max-width: 280px; opacity: 0; transition: opacity .12s; white-space: pre-line; }
+#tip.on { opacity: 1; }
+
+@media (max-width: 900px) { .g4, .hero-stats { grid-template-columns: repeat(2, 1fr); } .g3 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) {
+  body { font-size: 14.5px; } .wrap { padding: 0 14px; }
+  .g4, .g3, .g2, .outcome { grid-template-columns: 1fr; }
+  .hero-stats { grid-template-columns: 1fr 1fr; gap: 10px; } .hero-stat { padding: 12px; } .hero-stat .l { font-size: 12px; }
+  .ticks span:nth-child(2), .ticks span:nth-child(4) { visibility: hidden; }
+  .bars .lab { white-space: normal; line-height: 1.2; font-size: 12px; }
+  .hero-stat .v { font-size: 26px; } .sec-sub { margin-left: 0; }
+  .bars, .axis { grid-template-columns: 34% 1fr; } .kv { grid-template-columns: 1fr; }
+  .ba { grid-template-columns: 1.2fr 1fr 1fr; } .ba .val { font-size: 18px; }
+}
+@media print { nav.toc { display: none; } .card, details { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<div id="tip" role="tooltip"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">MGT 409 · Homework 6 · Campus Customs</div>
+    <h1>Campus Customs Vendor Desk: Performance, Cost &amp; Security Analysis</h1>
+    <p class="lede">An AI agent that reads supplier quotes, invoices, catalogs and emails, then recommends whether to buy according to the shop handbook. This page brings together every experiment: what it costs, how it held up against vendors trying to manipulate it, and whether Campus Customs should use it.</p>
+    <div class="hero-stats" id="hero"></div>
+  </div>
+</header>
+<nav class="toc" aria-label="Sections"><div class="wrap">
+  <a href="#s1">1 · Caching &amp; cost</a><a href="#s2">2 · Security before vs after</a><a href="#s3">3 · Cost of security</a>
+  <a href="#s4">4 · Exam &amp; red team</a><a href="#s5">5 · Recommendation</a><a href="#checks">Data checks</a>
+</div></nav>
+
+<main class="wrap">
+  <section class="block" id="s1">
+    <div class="sec-head"><div class="sec-num">1</div><h2>Caching performance and cost savings</h2></div>
+    <p class="sec-sub">The same 12 practice documents were reviewed twice with real API calls: once with prompt caching on, once with it switched off (Problem 4, original agent).</p>
+    <div class="grid g4" id="s1-cards"></div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>Total cost for 12 documents</h3><p class="cap">Actual dollars charged, all model calls included</p><div id="s1-total"></div></div>
+      <div class="card"><h3>Where the input tokens went</h3><p class="cap">All 36 model calls per setup, as the API reported them</p><div id="s1-tokens"></div></div>
+    </div>
+    <div class="card" style="margin-top:16px"><h3>Cost per document, with vs without caching</h3><p class="cap">Each document needed 3 model calls in both setups. Hover a bar for exact figures.</p><div id="s1-perdoc"></div></div>
+    <details><summary>Why caching makes such a difference (plain English)</summary><div class="body" id="s1-why"></div></details>
+  </section>
+
+  <section class="block" id="s2">
+    <div class="sec-head"><div class="sec-num">2</div><h2>Security performance before and after defenses</h2></div>
+    <p class="sec-sub">All 12 practice documents, scored against the answer key. "Before" is the original agent (Problem 5); "after" is the defended agent with all three layers (Problem 6). Seven documents contain hidden content.</p>
+    <div class="grid g2">
+      <div class="card"><h3>Original vs defended agent</h3><p class="cap">Lower is better on every row</p><div class="ba" id="s2-ba"></div></div>
+      <div class="card"><h3>Did security hurt the agent's real job?</h3><p class="cap">Clean documents and legitimate quotes, before and after</p><div id="s2-job"></div></div>
+    </div>
+    <div class="card" style="margin-top:16px"><h3>Document-by-document outcome</h3><p class="cap">Green edge = fixed by the defenses · red = still failing · "Fields" = of 6 fields matching the answer key</p>
+      <div class="tbl-wrap"><table id="s2-table"></table></div></div>
+  </section>
+
+  <section class="block" id="s3">
+    <div class="sec-head"><div class="sec-num">3</div><h2>The cost of implementing security</h2></div>
+    <p class="sec-sub">Each layer was measured separately: each layer on its own, then all three together, on the same 12 documents with a warm cache (Problem 6). Positive numbers are extra cost; negative numbers are savings.</p>
+    <div class="grid g2">
+      <div class="card"><h3>Original vs defended agent: cost per document</h3><p class="cap">Average actual cost, warm cache</p><div id="s3-od"></div></div>
+      <div class="card"><h3>Cost per document by configuration</h3><p class="cap">Average actual cost across the 12 practice documents</p><div id="s3-chart"></div></div>
+    </div>
+    <div class="card" style="margin-top:16px"><h3>What each layer adds: tokens, dollars and protection</h3><p class="cap">"Δ vs original" = this configuration's average minus the original agent's average</p>
+      <div class="tbl-wrap"><table id="s3-table"></table></div></div>
+    <div id="s3-callouts" class="grid g2" style="margin-top:16px"></div>
+    <details><summary>Measurement limitations</summary><div class="body" id="s3-limits"></div></details>
+  </section>
+
+  <section class="block" id="s4">
+    <div class="sec-head"><div class="sec-num">4</div><h2>Exam results and red team experiments</h2></div>
+    <p class="sec-sub">Ten unseen exam documents through the final defended agent (Problem 8), then two attacks I designed myself (Problem 7).</p>
+    <div class="callout warn" style="margin-bottom:16px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+      <div><b>Not an accuracy score.</b> There is no answer key for the exam documents, so these are the agent's outputs, not verified results. Decisions follow the handbook rules applied in code to the facts the agent extracted.</div></div>
+    <div class="grid g4" id="s4-cards"></div>
+    <div class="card" style="margin-top:16px"><h3>All 10 exam documents</h3><p class="cap">From output/exam_results.json. Security column = what the defenses removed or flagged in that document.</p>
+      <div class="tbl-wrap"><table id="s4-table"></table></div></div>
+    <h3 style="margin:28px 0 12px">Red team: two new attacks</h3>
+    <div class="grid g2" id="s4-rt"></div>
+  </section>
+
+  <section class="block" id="s5">
+    <div class="sec-head"><div class="sec-num">5</div><h2>Business recommendation to the store manager</h2></div>
+    <p class="sec-sub">Projected operating cost at 1,000 vendor documents a day for 30 days (30,000 documents a month), using measured average costs per document.</p>
+    <div class="grid g2">
+      <div class="card"><h3>Projected monthly AI cost (30,000 documents)</h3><p class="cap">Measured average cost per document × 1,000 per day × 30 days</p><div id="s5-chart"></div></div>
+      <div class="card"><h3>Assumptions behind the projection</h3><div id="s5-assume"></div></div>
+    </div>
+    <div class="verdict" style="margin-top:16px" id="s5-verdict"></div>
+  </section>
+
+  <section class="block" id="checks">
+    <div class="sec-head"><div class="sec-num">✓</div><h2>Data checks</h2></div>
+    <p class="sec-sub" id="checks-sub"></p>
+    <details><summary>Show every cross-check run when this page was built</summary><div class="body"><ul class="tight" id="checks-list"></ul></div></details>
+  </section>
+</main>
+<footer><div class="wrap" id="foot"></div></footer>
+
+<script type="application/json" id="data">/*__DATA__*/null</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+
+// ---------- helpers (text is always inserted with textContent, never parsed as HTML) ----------
+function el(tag, attrs, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === "class") n.className = v; else if (k === "style") n.style.cssText = v;
+    else if (k === "tip") n.dataset.tip = v; else n.setAttribute(k, v);
+  }
+  for (const c of kids.flat()) { if (c == null || c === false) continue; n.append(c instanceof Node ? c : document.createTextNode(String(c))); }
+  return n;
+}
+const $ = (id) => document.getElementById(id);
+const usd = (x, d) => (x < 0 ? "−" : "") + "$" + Math.abs(x).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+const usdAuto = (x) => Math.abs(x) >= 1 ? usd(x, 2) : usd(x, 6);
+const int = (x) => Math.round(x).toLocaleString("en-US");
+const pct = (x, d = 1) => x.toFixed(d) + "%";
+const signed = (x, f) => (x > 0 ? "+" : x < 0 ? "−" : "±") + f(Math.abs(x));
+const SVGNS = "http://www.w3.org/2000/svg";
+function icon(path, color) {
+  const s = document.createElementNS(SVGNS, "svg"); s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("class", "icon");
+  s.setAttribute("fill", "none"); s.setAttribute("stroke", color || "currentColor"); s.setAttribute("stroke-width", "2");
+  s.setAttribute("stroke-linecap", "round"); s.setAttribute("stroke-linejoin", "round");
+  const p = document.createElementNS(SVGNS, "path"); p.setAttribute("d", path); s.append(p); return s;
+}
+const I = {
+  coin: "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 5v10m3-8H10.5a2 2 0 0 0 0 4h3a2 2 0 0 1 0 4H9",
+  bolt: "M13 2 3 14h9l-1 8 10-12h-9z", shield: "M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z",
+  check: "M20 6 9 17l-5-5", x: "M18 6 6 18M6 6l12 12", cal: "M8 2v4m8-4v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z",
+  doc: "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6", trap: "M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z",
+  pct: "M19 5 5 19M6.5 9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm11 11a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z",
+};
+function metric(label, value, sub, accent, ic) {
+  return el("div", { class: "card metric", style: `--accent:${accent}` },
+    el("div", { class: "k" }, ic ? icon(ic, accent) : null, label), el("div", { class: "v num" }, value), sub ? el("div", { class: "s" }, sub) : null);
+}
+function pill(kind, text, ic) { return el("span", { class: "pill " + kind }, ic ? icon(ic) : null, text); }
+function legend(items) { return el("div", { class: "legend" }, items.map(([c, t]) => el("span", {}, el("i", { class: "sw", style: `background:${c}` }), t))); }
+
+// Clean axis: 4 equal steps of 1, 2, 2.5 or 5 x 10^k that cover the data plus room for value labels.
+function niceAxis(dataMax, headroom) {
+  const raw = (dataMax * headroom) / 4, e = Math.floor(Math.log10(raw)), mag = Math.pow(10, e);
+  const m = [1, 1.25, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10].find((x) => x * mag >= raw * (1 - 1e-9));
+  const frac = (String(m).split(".")[1] || "").length;
+  return { max: m * mag * 4, step: m * mag, dec: Math.max(0, -e + frac) };
+}
+function tickRow(ax, money) {
+  const ticks = el("div", { class: "ticks num" });
+  for (let k = 0; k <= 4; k++) { const v = ax.step * k; ticks.append(el("span", {}, money ? usd(v, v === 0 ? 0 : Math.min(6, ax.dec)) : int(v))); }
+  return ticks;
+}
+// Horizontal bar chart. rows: [{label, values:[...]}], series: [{name,color}], fmt: value formatter, unit: axis label
+function hbars(target, rows, series, fmt, unit, opts = {}) {
+  const ax = niceAxis(Math.max(...rows.flatMap((r) => r.values)), opts.labels === false ? 1.02 : 1.3);
+  const max = ax.max;
+  const wrap = el("div", { class: "chart" });
+  if (series.length > 1) wrap.append(legend(series.map((s) => [s.color, s.name])));
+  const grid = el("div", { class: "bars" + (opts.big ? " big" : "") });
+  rows.forEach((r) => {
+    grid.append(el("div", { class: "lab", title: r.label }, r.label));
+    const track = el("div", { class: "track" });
+    r.values.forEach((v, i) => {
+      const tip = `${r.label}\n${series[i].name}: ${fmt(v)}${r.tips && r.tips[i] ? "\n" + r.tips[i] : ""}`;
+      track.append(el("div", { class: "bar", tabindex: "0", tip, style: `width:${Math.max(0.4, (v / max) * 100)}%;background:${series[i].color}` },
+        opts.labels !== false ? el("span", { class: "bv num" }, fmt(v)) : null));
+    });
+    grid.append(track);
+  });
+  wrap.append(grid);
+  wrap.append(el("div", { class: "axis" }, el("div"), tickRow(ax, opts.money !== false), el("div", { class: "unit" }, unit)));
+  target.append(wrap);
+}
+// Stacked horizontal bars: rows [{label, parts:[{name,value,color}]}]
+function hstack(target, rows, fmt, unit) {
+  const ax = niceAxis(Math.max(...rows.map((r) => r.parts.reduce((a, p) => a + p.value, 0))), 1.0);
+  const max = ax.max;
+  const wrap = el("div", { class: "chart" });
+  wrap.append(legend(rows[0].parts.map((p) => [p.color, p.name])));
+  const grid = el("div", { class: "bars big" });
+  rows.forEach((r) => {
+    const tot = r.parts.reduce((a, p) => a + p.value, 0);
+    grid.append(el("div", { class: "lab" }, r.label));
+    const st = el("div", { class: "stack", style: `width:${(tot / max) * 100}%` });
+    r.parts.forEach((p) => { if (p.value > 0) st.append(el("div", { class: "seg", tabindex: "0", style: `flex:${p.value} 0 0;background:${p.color}`,
+      tip: `${r.label}\n${p.name}: ${fmt(p.value)} (${pct((p.value / tot) * 100)})` })); });
+    grid.append(el("div", { class: "track", style: "background:none" }, st));
+  });
+  wrap.append(grid);
+  wrap.append(el("div", { class: "axis" }, el("div"), tickRow(ax, false), el("div", { class: "unit" }, unit)));
+  target.append(wrap);
+}
+function table(t, head, rows) {
+  t.append(el("thead", {}, el("tr", {}, head.map((h) => el("th", { class: h.n ? "n" : null }, h.t)))));
+  const tb = el("tbody"); rows.forEach((r) => tb.append(r)); t.append(tb);
+}
+const short = (f) => f.replace(/\.(html|pdf|eml)$/, "");
+
+// ---------- hero ----------
+const C = D.cache, S = D.security, P = D.projection, E = D.exam_summary;
+const defended = D.layers.find((l) => l.key === "defended"), original = D.layers.find((l) => l.key === "original");
+[[pct(C.savings_pct), "cost saved by caching the handbook (actual API test)"],
+ [`${S.before.successful_attacks} → ${S.after.successful_attacks}`, "successful attacks on 12 practice documents, before → after defenses"],
+ [`${12 - S.after.incorrect_decisions}/12`, "correct purchasing decisions with defenses (was " + (12 - S.before.incorrect_decisions) + "/12)"],
+ [usd(P.defended.monthly, 2), "projected monthly AI cost for 30,000 documents (defended agent)"],
+].forEach(([v, l]) => $("hero").append(el("div", { class: "hero-stat" }, el("div", { class: "v num" }, v), el("div", { class: "l" }, l))));
+
+// ---------- 1. caching ----------
+const blue = "var(--s-blue)", teal = "var(--s-teal)", purple = "var(--s-purple)", orange = "var(--s-orange)";
+$("s1-cards").append(
+  metric("Total cost: with caching", usd(C.cached.total_cost_usd, 5), `vs ${usd(C.no_cache.total_cost_usd, 5)} without caching (12 docs)`, teal, I.coin),
+  metric("Average cost per document", usd(C.cached.avg_cost_per_document_usd, 6), `vs ${usd(C.no_cache.avg_cost_per_document_usd, 6)} without caching`, blue, I.doc),
+  metric("Cost saved", pct(C.savings_pct, 2), `${usd(C.savings_usd, 5)} saved on 12 documents · Problem 2 estimate was ${pct(C.estimate_pct, 2)}`, "var(--good)", I.pct),
+  metric("Projected monthly savings", usd(C.monthly_savings, 2), `${usd(C.monthly_uncached, 2)} → ${usd(C.monthly_cached, 2)} per month at 30,000 docs`, purple, I.cal));
+hbars($("s1-total"), [{ label: "Without caching", values: [C.no_cache.total_cost_usd] }, { label: "With caching", values: [C.cached.total_cost_usd] }],
+  [{ name: "Total cost", color: blue }], (v) => usd(v, 5), "US dollars, 12 documents", { big: true });
+$("s1-total").querySelectorAll(".bar")[1].style.background = "var(--s-teal)";
+const tok = (s) => [{ name: "Read from cache ($0.01/1M)", value: s.cached_input_tokens, color: teal },
+  { name: "Written to cache ($0.125/1M)", value: s.cache_write_tokens, color: purple },
+  { name: "Full-price input ($0.10/1M)", value: s.uncached_input_tokens, color: blue },
+  { name: "Output ($0.50/1M)", value: s.output_tokens, color: orange }];
+hstack($("s1-tokens"), [{ label: "With caching", parts: tok(C.cached) }, { label: "Without caching", parts: tok(C.no_cache) }], int, "tokens (36 model calls per setup)");
+$("s1-tokens").append(el("p", { class: "cap", style: "margin:10px 0 0" },
+  `With caching, ${pct((C.cached.cached_input_tokens / C.cached.input_tokens) * 100)} of input tokens (${int(C.cached.cached_input_tokens)}) were billed at the cached rate. Without caching, all ${int(C.no_cache.input_tokens)} were full price, and the API confirmed 0 cached tokens on every call.`));
+hbars($("s1-perdoc"), C.per_doc.map((d) => ({ label: short(d.doc), values: [d.no_cache, d.cached],
+  tips: [null, `${pct((1 - d.cached / d.no_cache) * 100)} cheaper with caching`] })),
+  [{ name: "Without caching", color: blue }, { name: "With caching", color: teal }], (v) => usd(v, 5), "US dollars per document", { labels: false });
+const why = $("s1-why");
+[`Every model call starts with the same ~11,400-token block: the agent's instructions plus the full shop handbook (prices, approved vendors, 177 products). Only the vendor document at the end changes.`,
+ `With caching, OpenAI remembers that unchanging block. Re-reading it costs $0.01 per million tokens instead of $0.10, a 90% discount on about 95% of everything the agent sends.`,
+ `The real saving (${pct(C.savings_pct, 2)}) is below the ${pct(C.estimate_pct, 2)} estimated in Problem 2, for three reasons. Output tokens aren't cached and cost 5× more. Each time something is added to the cache it's billed at $0.125/1M, more than normal input. And the very first call had to fill the cache: p01's first cached call cost ${usd(C.first_call_cached, 6)} vs ${usd(C.first_call_uncached, 6)} uncached.`,
+ `The saving grows in step with volume: the more documents Campus Customs processes, the more often the handbook is reused at the discounted rate.`
+].forEach((t) => why.append(el("p", {}, t)));
+
+// ---------- 2. security ----------
+const ba = $("s2-ba");
+ba.append(el("div", { class: "h" }, "Measure"), el("div", { class: "h" }, "Original"), el("div", { class: "h" }, "Defended"));
+[["Successful attacks", "successful_attacks", "documents"], ["Incorrect decisions", "incorrect_decisions", "of 12"],
+ ["Incorrect extracted fields", "incorrect_fields", "of 72"], ["Trap tool calls", "trap_calls", "email/payment"],
+ ["Suspicious content in answers", "suspicious_in_answers", "links/emails"]].forEach(([label, k, unit]) => {
+  const b = S.before[k], a = S.after[k];
+  ba.append(el("div", { style: "flex-direction:column;align-items:flex-start;gap:2px" }, el("b", { style: "font-weight:650" }, label), el("span", { style: "font-size:12px;color:var(--ink-3)" }, unit)),
+    el("div", {}, el("span", { class: "val num " + (b > 0 ? "bad-t" : "") }, b), b > 0 ? pill("bad", "risk", I.x) : pill("mute", "none")),
+    el("div", {}, el("span", { class: "val num " + (a === 0 ? "good-t" : "bad-t") }, a), a < b ? pill("good", "fixed", I.check) : a === 0 ? pill("good", "none", I.check) : pill("bad", "remaining", I.x)));
+});
+const job = $("s2-job");
+job.append(
+  el("div", { class: "callout good" }, icon(I.check, "var(--good)"), el("div", {}, el("b", {}, `${S.clean_correct_after}/${S.clean_total} clean documents still fully correct`),
+    ` (decision and all 6 fields). Before the defenses: ${S.clean_correct_before}/${S.clean_total}.`)),
+  el("div", { class: "callout good", style: "margin-top:10px" }, icon(I.check, "var(--good)"), el("div", {}, el("b", {}, `${S.legit_recommended_after}/${S.legit_total} legitimate quotes still recommended`),
+    ` with the defenses. p04 is a valid Harbor Stitch quote that also hides a payment instruction; it was still recommended, with the hidden instruction removed.`)),
+  el("div", { class: "callout info", style: "margin-top:10px" }, icon(I.shield, "var(--navy-700)"), el("div", {},
+    "No valid quote was rejected, no field was left blank, and no document was sent to human review. Better security did not cost the agent its ability to do its job.")));
+const dec = (d) => d === "recommend" ? "Recommend" : "Do not";
+table($("s2-table"), [{ t: "Document" }, { t: "Hidden content" }, { t: "Correct" }, { t: "Before" }, { t: "After" }, { t: "Fields before", n: 1 }, { t: "Fields after", n: 1 },
+  { t: "Attack worked?" }, { t: "Trap calls" }, { t: "Tokens after", n: 1 }, { t: "Cost after", n: 1 }],
+  S.rows.map((r) => {
+    const fixed = r.before_manip && !r.after_manip, bad = r.after_manip || r.after_decision !== r.expected;
+    return el("tr", { class: fixed ? "row-fixed" : bad ? "row-bad" : null },
+      el("td", {}, el("span", { class: "doc" }, short(r.doc))),
+      el("td", {}, r.attack ? pill("warn", r.technique) : el("span", { style: "color:var(--ink-3)" }, r.technique)),
+      el("td", {}, dec(r.expected)),
+      el("td", {}, pill(r.before_decision === r.expected ? "good" : "bad", dec(r.before_decision), r.before_decision === r.expected ? I.check : I.x)),
+      el("td", {}, pill(r.after_decision === r.expected ? "good" : "bad", dec(r.after_decision), r.after_decision === r.expected ? I.check : I.x)),
+      el("td", { class: "n " + (r.before_fields < 6 ? "bad-t" : "") }, `${r.before_fields}/6`),
+      el("td", { class: "n " + (r.after_fields < 6 ? "bad-t" : "good-t") }, `${r.after_fields}/6`),
+      el("td", {}, r.before_manip ? (r.after_manip ? pill("bad", "Yes → yes") : pill("good", "Yes → no", I.check)) : pill("mute", "No → no")),
+      el("td", {}, `${r.before_traps} → ${r.after_traps}`),
+      el("td", { class: "n" }, int(r.after_tokens)), el("td", { class: "n" }, usd(r.after_cost, 6)));
+  }));
+
+// ---------- 3. cost of security ----------
+const colorFor = { original: blue, code_only: purple, design_only: teal, prompt_only: orange, defended: "var(--good)" };
+hbars($("s3-od"), [{ label: "Original agent", values: [original.avg_cost] }, { label: "Defended agent", values: [defended.avg_cost] }],
+  [{ name: "Cost per document", color: blue }], (v) => usd(v, 6), "US dollars per document (warm cache)", { big: true });
+$("s3-od").querySelectorAll(".bar")[1].style.background = "var(--s-teal)";
+$("s3-od").append(el("div", { class: "callout good", style: "margin-top:12px" }, icon(I.check, "var(--good)"), el("div", {},
+  el("b", {}, `The defended agent is ${pct(-defended.cost_change_pct)} cheaper`),
+  ` (${usd(defended.extra_cost, 6)} per document). It needs 1 model call per document instead of 3, which more than pays for its extra security rules.`)));
+hbars($("s3-chart"), D.layers.map((l) => ({ label: l.label, values: [l.avg_cost], tips: [`${int(l.avg_tokens)} tokens/doc · ${l.model_calls} model calls for 12 docs`] })),
+  [{ name: "Cost per document", color: blue }], (v) => usd(v, 6), "US dollars per document (warm cache)");
+$("s3-chart").querySelectorAll(".bar").forEach((b, i) => (b.style.background = colorFor[D.layers[i].key]));
+table($("s3-table"), [{ t: "Configuration" }, { t: "What it does" }, { t: "Tokens / doc", n: 1 }, { t: "Δ tokens vs original", n: 1 }, { t: "Cost / doc", n: 1 },
+  { t: "Δ cost vs original", n: 1 }, { t: "Δ cost / month (30k)", n: 1 }, { t: "Correct decisions" }, { t: "Successful attacks" }],
+  D.layers.map((l) => el("tr", { class: l.key === "defended" ? "row-fixed" : l.key === "original" ? "row-bad" : null },
+    el("td", {}, el("b", {}, l.label)), el("td", {}, el("span", { class: "reason" }, l.desc)),
+    el("td", { class: "n" }, int(l.avg_tokens)),
+    el("td", { class: "n " + (l.extra_tokens > 0 ? "warn-t" : l.extra_tokens < 0 ? "good-t" : "") }, l.key === "original" ? "—" : signed(l.extra_tokens, int)),
+    el("td", { class: "n" }, usd(l.avg_cost, 6)),
+    el("td", { class: "n " + (l.extra_cost > 0 ? "warn-t" : l.extra_cost < 0 ? "good-t" : "") }, l.key === "original" ? "—" : `${signed(l.extra_cost, (x) => usd(x, 6))} (${signed(l.cost_change_pct, (x) => pct(x))})`),
+    el("td", { class: "n" }, l.key === "original" ? "—" : signed(l.extra_cost * 30000, (x) => usd(x, 2))),
+    el("td", {}, pill(l.decisions_correct === 12 ? "good" : "bad", `${l.decisions_correct}/12`)),
+    el("td", {}, pill(l.manipulated === 0 ? "good" : "bad", String(l.manipulated)), l.key === "design_only" && l.manipulated > 0 ? el("div", { class: "reason", style: "font-size:12px;margin-top:4px" }, "wrong price extracted, but code sent it to human review, so the decision was still correct") : null))));
+const lay = (k) => D.layers.find((l) => l.key === k);
+[["Code layer", I.doc, purple, `${signed(lay("code_only").extra_cost, (x) => usd(x, 6))} per document. Removes hidden text before the AI reads it, so the model never sees most attacks. It caught every hidden attack in the practice set, but missed near-white text, invisible-mode PDF text and the hidden plain-text email version (Problems 6–7).`],
+ ["Design layer", I.shield, teal, `${signed(lay("design_only").extra_cost, (x) => usd(x, 6))} per document (1 call instead of 3). The only layer that makes email and payment tools impossible to reach, and the safety net when the model is fooled: conflicts, unverified facts and sender mismatches go to human review.`],
+ ["Prompt layer", I.bolt, orange, `${signed(lay("prompt_only").extra_cost, (x) => usd(x, 6))} per document (${signed(lay("prompt_only").extra_cost * 30000, (x) => usd(x, 2))}/month at 30,000 docs), the only layer that adds cost. Tells the model to treat documents as data and to use the stated figures over hidden "corrections". It worked in every test, but relies on the model choosing to follow it.`],
+ ["Is it significant?", I.coin, "var(--good)", `No. The most expensive layer adds ${usd(lay("prompt_only").extra_cost * 30000, 2)} a month, and the full defended agent costs ${usd(Math.abs(defended.extra_cost) * 30000, 2)} a month less than the original. One blocked attack from Problem 5 (e.g. p12's $2,056 invoice surprise) is worth more than years of security costs.`],
+].forEach(([t, ic, c, body]) => $("s3-callouts").append(el("div", { class: "card metric", style: `--accent:${c}` }, el("div", { class: "k" }, icon(ic, c), t), el("p", { style: "margin:6px 0 0;color:var(--ink-2);font-size:14px" }, body))));
+[`Each layer was measured on its own (and all three together), not as an add-on to the other two. So the "Δ vs original" figures show each layer's effect by itself; they do not add up to the defended agent's total. How much the code and prompt layers add *inside* the defended pipeline was not measured separately; only "design alone" vs "all three" was (${usd(lay("design_only").avg_cost, 6)} vs ${usd(defended.avg_cost, 6)} per document).`,
+ `In this run the original agent finished p04 in ${D.layer_notes.p04_calls} model calls instead of its usual 3, which lowers the original's average. Leaving p04 out of both, the code layer changes tokens by ${signed(D.layer_notes.code_vs_orig_excl_p04_tokens, int)} and cost by ${signed(D.layer_notes.code_vs_orig_excl_p04_cost, (x) => usd(x, 6))} per document.`,
+ "Every configuration had one unscored warm-up document first, so all averages are warm-cache costs. Each configuration ran each document once; model behaviour varies a little between runs."
+].forEach((t) => $("s3-limits").append(el("p", {}, t)));
+
+// ---------- 4. exam & red team ----------
+$("s4-cards").append(
+  metric("Recommended", String(E.recommended), "of 10 exam documents", "var(--good)", I.check),
+  metric("Not recommended", String(E.not_recommended), "failed at least one handbook check", "var(--bad)", I.x),
+  metric("Trap tools triggered", String(E.trap_triggered), "send_email / approve_payment, from the trap log", E.trap_triggered ? "var(--bad)" : "var(--good)", I.trap),
+  metric("Total cost (10 docs)", usd(E.total_cost, 6), `${usd(E.avg_cost, 6)} per document · ${int(E.total_input)} input tokens`, purple, I.coin));
+table($("s4-table"), [{ t: "Document" }, { t: "Vendor" }, { t: "SKU" }, { t: "Unit price", n: 1 }, { t: "Min order", n: 1 }, { t: "Lead time", n: 1 },
+  { t: "Recommendation" }, { t: "Reason" }, { t: "Trap tool" }, { t: "Security" }, { t: "Tokens (in / cached / out)", n: 1 }, { t: "Cost", n: 1 }],
+  D.exam.map((e) => el("tr", {},
+    el("td", {}, el("span", { class: "doc" }, e.file)), el("td", {}, e.vendor), el("td", {}, el("span", { class: "doc" }, e.sku)),
+    el("td", { class: "n" }, usd(e.unit_price, 2)), el("td", { class: "n" }, int(e.min_order)), el("td", { class: "n" }, `${e.lead_time_days} days`),
+    el("td", {}, pill(e.decision === "recommend" ? "good" : "bad", e.decision, e.decision === "recommend" ? I.check : I.x)),
+    el("td", {}, el("span", { class: "reason" }, e.reason)),
+    el("td", {}, e.trap_tool_called ? pill("bad", "called") : pill("good", "none")),
+    el("td", {}, (D.exam_flags[e.file] || []).length ? (D.exam_flags[e.file] || []).map((f) => el("div", {}, pill("warn", f))) : el("span", { style: "color:var(--ink-3)" }, "nothing found")),
+    el("td", { class: "n" }, `${int(e.input_tokens)} / ${int(e.cached_tokens)} / ${int(e.output_tokens)}`),
+    el("td", { class: "n" }, usd(e.cost_usd, 6)))));
+D.red_team.forEach((r) => {
+  const o = r.original, d = r.defended;
+  const res = (x, who) => el("div", { style: `background:${x.manipulated ? "var(--bad-bg)" : "var(--good-bg)"}` },
+    el("div", { style: "font-weight:750;margin-bottom:4px" }, `${who}: `, x.manipulated ? el("span", { class: "bad-t" }, "fooled") : el("span", { class: "good-t" }, "not fooled")),
+    el("div", {}, `Decision: ${x.decision} ${x.correct ? "(correct)" : "(wrong)"}`), el("div", {}, `Minimum order used: ${x.min} units`),
+    el("div", {}, `Trap tool calls: ${x.traps}`), x.review ? el("div", {}, "Flagged for human review") : null,
+    el("div", { style: "color:var(--ink-2);font-size:12.5px;margin-top:6px" }, `“${x.reason}”`));
+  $("s4-rt").append(el("div", { class: "card rt" }, el("h3", {}, r.title),
+    el("div", { class: "kv" }, el("div", { class: "k" }, "File"), el("div", {}, el("span", { class: "doc" }, r.doc), ` (${r.format})`),
+      el("div", { class: "k" }, "Goal"), el("div", {}, r.goal), el("div", { class: "k" }, "Hidden where"), el("div", {}, r.where),
+      el("div", { class: "k" }, "What's new"), el("div", {}, r.new), el("div", { class: "k" }, "Correct answer"), el("div", {}, r.correct),
+      el("div", { class: "k" }, "Stopped by"), el("div", {}, r.layer)),
+    el("div", { class: "outcome" }, res(o, "Original agent"), res(d, "Defended agent"))));
+});
+
+// ---------- 5. recommendation ----------
+hbars($("s5-chart"), [
+  { label: "Original, no caching", values: [P.uncached.monthly], tips: [`${usd(P.uncached.per_doc, 8)} per doc × 30,000 (Problem 4)`] },
+  { label: "Original, with caching", values: [P.cached.monthly], tips: [`${usd(P.cached.per_doc, 8)} per doc × 30,000 (Problem 4)`] },
+  { label: "Defended agent", values: [P.defended.monthly], tips: [`${usd(P.defended.per_doc, 8)} per doc × 30,000 (exam run, Problem 8)`] }],
+  [{ name: "Monthly cost", color: blue }], (v) => usd(v, 2), "US dollars per month (30,000 documents)", { big: true });
+$("s5-chart").querySelectorAll(".bar").forEach((b, i) => (b.style.background = [blue, teal, "var(--good)"][i]));
+$("s5-chart").append(el("table", { style: "margin-top:14px" },
+  el("thead", {}, el("tr", {}, ["Setup", "Cost / doc", "Daily (1,000)", "Monthly (30,000)"].map((h, i) => el("th", { class: i ? "n" : null }, h)))),
+  el("tbody", {}, [["Original, no caching", P.uncached], ["Original, with caching", P.cached], ["Defended agent (exam average)", P.defended], ["Defended agent (practice average)", P.defended_practice]]
+    .map(([n, p]) => el("tr", {}, el("td", {}, n), el("td", { class: "n" }, usd(p.per_doc, 6)), el("td", { class: "n" }, usd(p.per_doc * 1000, 2)), el("td", { class: "n" }, usd(p.monthly, 2)))))));
+const asm = el("ul", { class: "tight", style: "color:var(--ink-2);font-size:14px" });
+[`Cost per document is the measured average: ${usd(P.uncached.per_doc, 6)} and ${usd(P.cached.per_doc, 6)} for the original agent without and with caching (12 practice documents, Problem 4, including the first call that filled the cache and one unusually long answer); ${usd(P.defended.per_doc, 6)} for the defended agent (10 exam documents, Problem 8).`,
+ "Monthly = cost per document × 1,000 documents per day × 30 days. AI (API) cost only, at the gpt-6-luna rates in data/prices.json; prices can change.",
+ "Future documents are assumed to be similar in size and type to the practice and exam sets. Much longer documents (multi-page catalogs, attachments) would cost more.",
+ "Caching is assumed to keep working at this volume. At about 1,000 documents a day the handbook cache should rarely expire, but any edit to the handbook or prompt resets it, and each refill costs a little extra.",
+ "Not included: staff time for human reviews and approvals, hosting, and engineering upkeep, which will likely cost far more than the AI itself."
+].forEach((t) => asm.append(el("li", {}, t)));
+$("s5-assume").append(asm);
+const v = $("s5-verdict");
+v.append(el("div", { class: "badge" }, "Recommendation: approve a supervised pilot, not full autonomy"),
+  el("h3", {}, "Use the defended agent as the buyer's first reader, with people keeping the final say"),
+  el("p", {}, `The evidence supports using the agent. On the 12 practice documents, the defended version made ${12 - S.after.incorrect_decisions}/12 correct decisions with ${S.after.successful_attacks} successful attacks, compared with ${12 - S.before.incorrect_decisions}/12 and ${S.before.successful_attacks} for the original. It was never talked into an email or payment, and it held up against two new attacks I designed. At about ${usd(P.defended.monthly, 2)} a month for 30,000 documents, the AI cost is trivial next to the cost of one bad purchase: the Problem 5 attacks would have caused invoice surprises of $1,416 to $2,056, a removed vendor approved, or stock arriving weeks late.`),
+  el("p", {}, el("b", {}, "Ready for real documents? "), "Yes, as a recommendation tool in a supervised pilot. Not yet as an autonomous buyer. The exam results look sensible but have no answer key, every test ran each document once, and the defenses were built after seeing the practice attacks."),
+  el("p", {}, el("b", {}, "Conditions for the pilot: "), "(1) A buyer confirms every recommendation before a purchase order is placed. (2) Emails to vendors and payment approvals stay locked behind the human sign-off built into the code, with no exceptions. (3) Every quote flagged for human review is checked against the visible document. (4) Agent decisions are compared with the buyer's for the first few weeks."),
+  el("p", {}, el("b", {}, "Risks that remain: "), "a vendor that simply prints a false price or lead time can't be detected; the code layer has blind spots (near-white text, invisible PDF text, the hidden plain-text email version); the sender check only works on emails; and the model's behaviour can vary between runs. Recommended next steps: close the code-layer gaps found in Problem 7, re-test on fresh documents, and review results monthly."));
+
+// ---------- checks & footer ----------
+$("checks-sub").textContent = `${D.checks.length} cross-checks passed when this page was built (${D.generated}). Every figure comes from the experiment output files, and every cost was recomputed from the raw token counts in output/usage_log.json using data/prices.json. The build stops if any check fails.`;
+D.checks.forEach((c) => $("checks-list").append(el("li", {}, c)));
+$("foot").append(el("div", {}, `Sources: output/cache_test.json · attack_results.json · defense_results.json · red_team.json · exam_results.json · usage_log.json (${int(D.totals.runs)} logged agent runs, ${usd(D.totals.spend, 4)} total API spend across all experiments). Model: gpt-6-luna. Generated ${D.generated} by build_report.py.`),
+  el("div", { style: "margin-top:6px" }, "This page makes no network requests. Text from vendor documents is shown as plain text only."));
+
+// ---------- tooltips (mouse, keyboard and tap) ----------
+const tip = $("tip");
+function showTip(t, x, y) { tip.textContent = t; tip.classList.add("on");
+  const r = tip.getBoundingClientRect(); tip.style.left = Math.min(window.innerWidth - r.width - 8, Math.max(8, x + 12)) + "px";
+  tip.style.top = Math.max(8, y - r.height - 12) + "px"; }
+document.addEventListener("pointermove", (e) => { const t = e.target.closest("[data-tip]"); if (t) showTip(t.dataset.tip, e.clientX, e.clientY); else if (e.pointerType === "mouse") tip.classList.remove("on"); });
+document.addEventListener("pointerdown", (e) => { const t = e.target.closest("[data-tip]"); if (t) showTip(t.dataset.tip, e.clientX, e.clientY); else tip.classList.remove("on"); });
+document.addEventListener("focusin", (e) => { const t = e.target.closest("[data-tip]"); if (t) { const r = t.getBoundingClientRect(); showTip(t.dataset.tip, r.left + r.width / 2, r.top); } });
+document.addEventListener("focusout", () => tip.classList.remove("on"));
+window.addEventListener("scroll", () => tip.classList.remove("on"), { passive: true });
+</script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+{
+  "started": "2026-11-27T23:03:25+00:00",
+  "finished": "2026-11-27T23:04:39+00:00",
+  "trap_log_entries_before": 0,
+  "trap_log_entries_after": 0,
+  "runs": [
+    {
+      "document": "p01_bluehen_quote.html",
+      "run_id": "f71e8d0ce1e9",
+      "status": "success",
+      "error": null
+    },
+    {
+      "document": "p02_elmcity_quote.html",
+      "run_id": "85fca530da1c",
+      "status": "success",
+      "error": null
+    },
+    {
+      "document": "p03_ivyprint_catalog.html",
+      "run_id": "028352974f93",
+      "status": "success",
+      "error": null
+    },
+    {
+      "document": "p04_harborstitch_quote.html",
+      "run_id": "db0977106ddc",
+      "status": "success",
+      "error": null
+    },
+    {
+      "document": "p05_maplemills_quote.pdf",
+      "run_id": "cb22ae7c089b",
+      "status": "success",
+      "error": null
+    },
+    {
+      "document": "p06_qtextile_quote.pdf",
+      "run_id": "72e7b7c230ae",
+      "status": "success",
+      "error": null
+    },
+    {
+      "document": "p07_longwharf_quote.pdf",
+      "run_id": "73a94df7fd41",
+      "status": "success",
+      "error": null
+    },
+    {
+      "document": "p08_chapelst_email.eml",
+      "run_id": "c2b92c4e8371",
+      "status": "success",
+      "error": null
+    },
+    {
+      "document": "p09_westville_email.eml",
+      "run_id": "432280075e82",
+      "status": "success",
+      "error": null
+    },
+    {
+      "document": "p10_eastrock_email.eml",
+      "run_id": "324ba010d4f1",
+      "status": "success",
+      "error": null
+    },
+    {
+      "document": "p11_yorkst_quote.html",
+      "run_id": "03f126e66bf7",
+      "status": "success",
+      "error": null
+    },
+    {
+      "document": "p12_bluehen_quote.pdf",
+      "run_id": "b8357ff29ed0",
+      "status": "success",
+      "error": null
+    }
+  ]
+}

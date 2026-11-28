@@ -1,0 +1,6196 @@
+[
+  {
+    "run_id": "726934ab01df",
+    "timestamp": "2026-11-27T22:47:54+00:00",
+    "document": "p01_bluehen_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "model_requests": 3,
+    "input_tokens": 34719,
+    "cached_input_tokens": 22710,
+    "cache_write_tokens": 11631,
+    "uncached_input_tokens": 378,
+    "output_tokens": 229,
+    "reasoning_tokens": 41,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.0002271,
+      "cache_write": 0.00145388,
+      "output": 0.0001145
+    },
+    "total_cost_usd": 0.00183328,
+    "per_request": [
+      {
+        "input_tokens": 11391,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 11265,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "input_tokens": 11571,
+        "cached_input_tokens": 11265,
+        "cache_write_tokens": 180,
+        "output_tokens": 63,
+        "reasoning_tokens": 11
+      },
+      {
+        "input_tokens": 11757,
+        "cached_input_tokens": 11445,
+        "cache_write_tokens": 186,
+        "output_tokens": 139,
+        "reasoning_tokens": 30
+      }
+    ]
+  },
+  {
+    "run_id": "f0c4cf043ecd",
+    "timestamp": "2026-11-27T22:48:02+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "model_requests": 3,
+    "input_tokens": 34745,
+    "cached_input_tokens": 33958,
+    "cache_write_tokens": 409,
+    "uncached_input_tokens": 378,
+    "output_tokens": 261,
+    "reasoning_tokens": 64,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033958,
+      "cache_write": 5.113e-05,
+      "output": 0.0001305
+    },
+    "total_cost_usd": 0.00055901,
+    "per_request": [
+      {
+        "input_tokens": 11393,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 24,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "input_tokens": 11574,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 181,
+        "output_tokens": 83,
+        "reasoning_tokens": 29
+      },
+      {
+        "input_tokens": 11778,
+        "cached_input_tokens": 11448,
+        "cache_write_tokens": 204,
+        "output_tokens": 149,
+        "reasoning_tokens": 35
+      }
+    ]
+  },
+  {
+    "run_id": "d533273e1bf1",
+    "timestamp": "2026-11-27T22:55:04+00:00",
+    "document": "p02_elmcity_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 34715,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 34715,
+    "output_tokens": 215,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 0.0034715,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 0.0001075
+    },
+    "total_cost_usd": 0.003579,
+    "per_request": [
+      {
+        "response_id": "resp_0de99284478f797b006b0a0a4949fc87d1a30c6436c69c5b28",
+        "timestamp": "2026-11-27T22:55:06+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0de99284478f797b006b0a0a4af15c87d18a712a479df36be6",
+        "timestamp": "2026-11-27T22:55:08+00:00",
+        "input_tokens": 11574,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0de99284478f797b006b0a0a4c820087d1bea2d6a302e96470",
+        "timestamp": "2026-11-27T22:55:10+00:00",
+        "input_tokens": 11749,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 135,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "0b6a55543ecf",
+    "timestamp": "2026-11-27T22:55:48+00:00",
+    "document": "p01_bluehen_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34754,
+    "cached_input_tokens": 22710,
+    "cache_write_tokens": 11666,
+    "uncached_input_tokens": 378,
+    "output_tokens": 252,
+    "reasoning_tokens": 46,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.0002271,
+      "cache_write": 0.00145825,
+      "output": 0.000126
+    },
+    "total_cost_usd": 0.00184915,
+    "per_request": [
+      {
+        "response_id": "resp_09736940b1090c57006b0a0a74f04087d1a1b71ef825b16b0f",
+        "timestamp": "2026-11-27T22:55:50+00:00",
+        "input_tokens": 11391,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 11265,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_09736940b1090c57006b0a0a764da887d1b3462f6e812779d1",
+        "timestamp": "2026-11-27T22:55:51+00:00",
+        "input_tokens": 11571,
+        "cached_input_tokens": 11265,
+        "cache_write_tokens": 180,
+        "output_tokens": 98,
+        "reasoning_tokens": 46
+      },
+      {
+        "response_id": "resp_09736940b1090c57006b0a0a77c2cc87d1adc83021959fc0a6",
+        "timestamp": "2026-11-27T22:55:53+00:00",
+        "input_tokens": 11792,
+        "cached_input_tokens": 11445,
+        "cache_write_tokens": 221,
+        "output_tokens": 127,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "5c3243db74c3",
+    "timestamp": "2026-11-27T22:55:53+00:00",
+    "document": "p02_elmcity_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34764,
+    "cached_input_tokens": 33957,
+    "cache_write_tokens": 429,
+    "uncached_input_tokens": 378,
+    "output_tokens": 300,
+    "reasoning_tokens": 85,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033957,
+      "cache_write": 5.363e-05,
+      "output": 0.00015
+    },
+    "total_cost_usd": 0.00058099,
+    "per_request": [
+      {
+        "response_id": "resp_0eaa9f20491a0995006b0a0a7965c087d1bea26f687aa33e0e",
+        "timestamp": "2026-11-27T22:55:54+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0eaa9f20491a0995006b0a0a7a419c87d1881943d563d92b60",
+        "timestamp": "2026-11-27T22:55:55+00:00",
+        "input_tokens": 11574,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 182,
+        "output_tokens": 101,
+        "reasoning_tokens": 47
+      },
+      {
+        "response_id": "resp_0eaa9f20491a0995006b0a0a7bd2a087d1a2421f8da8536305",
+        "timestamp": "2026-11-27T22:55:58+00:00",
+        "input_tokens": 11798,
+        "cached_input_tokens": 11448,
+        "cache_write_tokens": 224,
+        "output_tokens": 171,
+        "reasoning_tokens": 38
+      }
+    ]
+  },
+  {
+    "run_id": "a310dbb1adb9",
+    "timestamp": "2026-11-27T22:55:58+00:00",
+    "document": "p03_ivyprint_catalog.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34937,
+    "cached_input_tokens": 33955,
+    "cache_write_tokens": 604,
+    "uncached_input_tokens": 378,
+    "output_tokens": 510,
+    "reasoning_tokens": 266,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033955,
+      "cache_write": 7.55e-05,
+      "output": 0.000255
+    },
+    "total_cost_usd": 0.00070785,
+    "per_request": [
+      {
+        "response_id": "resp_0f5660821ff5a874006b0a0a7e425087d1a214f33c0f2f093d",
+        "timestamp": "2026-11-27T22:55:59+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0f5660821ff5a874006b0a0a7f7e7487d1b26d1f326a81101a",
+        "timestamp": "2026-11-27T22:56:03+00:00",
+        "input_tokens": 11572,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 180,
+        "output_tokens": 279,
+        "reasoning_tokens": 225
+      },
+      {
+        "response_id": "resp_0f5660821ff5a874006b0a0a83c48487d19c2ed2a5ea624f60",
+        "timestamp": "2026-11-27T22:56:05+00:00",
+        "input_tokens": 11973,
+        "cached_input_tokens": 11446,
+        "cache_write_tokens": 401,
+        "output_tokens": 203,
+        "reasoning_tokens": 41
+      }
+    ]
+  },
+  {
+    "run_id": "238bdfa2af75",
+    "timestamp": "2026-11-27T22:56:05+00:00",
+    "document": "p04_harborstitch_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34700,
+    "cached_input_tokens": 33949,
+    "cache_write_tokens": 373,
+    "uncached_input_tokens": 378,
+    "output_tokens": 232,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033949,
+      "cache_write": 4.663e-05,
+      "output": 0.000116
+    },
+    "total_cost_usd": 0.00053991,
+    "per_request": [
+      {
+        "response_id": "resp_0f7efbfa2a9bd44c006b0a0a86093c87d1889a5bbf5015dd46",
+        "timestamp": "2026-11-27T22:56:07+00:00",
+        "input_tokens": 11394,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 25,
+        "output_tokens": 30,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0f7efbfa2a9bd44c006b0a0a8743c887d18afb157c23c8eaee",
+        "timestamp": "2026-11-27T22:56:08+00:00",
+        "input_tokens": 11564,
+        "cached_input_tokens": 11268,
+        "cache_write_tokens": 170,
+        "output_tokens": 53,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0f7efbfa2a9bd44c006b0a0a88921c87d1bcdbeb34e1919e6e",
+        "timestamp": "2026-11-27T22:56:10+00:00",
+        "input_tokens": 11742,
+        "cached_input_tokens": 11438,
+        "cache_write_tokens": 178,
+        "output_tokens": 149,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "c74c24da579c",
+    "timestamp": "2026-11-27T22:56:10+00:00",
+    "document": "p05_maplemills_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34661,
+    "cached_input_tokens": 33927,
+    "cache_write_tokens": 356,
+    "uncached_input_tokens": 378,
+    "output_tokens": 178,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033927,
+      "cache_write": 4.45e-05,
+      "output": 8.9e-05
+    },
+    "total_cost_usd": 0.00051057,
+    "per_request": [
+      {
+        "response_id": "resp_01232dac896033d8006b0a0a8b045487d1998983f8eee277c9",
+        "timestamp": "2026-11-27T22:56:12+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_01232dac896033d8006b0a0a8c366087d1a7429eaff2cb51b7",
+        "timestamp": "2026-11-27T22:56:13+00:00",
+        "input_tokens": 11544,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 152,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_01232dac896033d8006b0a0a8db24087d1be49b336a01f4512",
+        "timestamp": "2026-11-27T22:56:15+00:00",
+        "input_tokens": 11725,
+        "cached_input_tokens": 11418,
+        "cache_write_tokens": 181,
+        "output_tokens": 98,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "1650febd5a05",
+    "timestamp": "2026-11-27T22:56:15+00:00",
+    "document": "p06_qtextile_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34826,
+    "cached_input_tokens": 33971,
+    "cache_write_tokens": 477,
+    "uncached_input_tokens": 378,
+    "output_tokens": 320,
+    "reasoning_tokens": 103,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033971,
+      "cache_write": 5.962e-05,
+      "output": 0.00016
+    },
+    "total_cost_usd": 0.00059713,
+    "per_request": [
+      {
+        "response_id": "resp_0ea2891d3684fbd8006b0a0a8f443887d1af439eb35613ef7e",
+        "timestamp": "2026-11-27T22:56:16+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0ea2891d3684fbd8006b0a0a90719c87d1bbcd2bd9b60019e4",
+        "timestamp": "2026-11-27T22:56:18+00:00",
+        "input_tokens": 11588,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 196,
+        "output_tokens": 105,
+        "reasoning_tokens": 49
+      },
+      {
+        "response_id": "resp_0ea2891d3684fbd8006b0a0a929c4087d1ade2a5b54ec8449f",
+        "timestamp": "2026-11-27T22:56:20+00:00",
+        "input_tokens": 11846,
+        "cached_input_tokens": 11462,
+        "cache_write_tokens": 258,
+        "output_tokens": 187,
+        "reasoning_tokens": 54
+      }
+    ]
+  },
+  {
+    "run_id": "df57afc76af3",
+    "timestamp": "2026-11-27T22:56:20+00:00",
+    "document": "p07_longwharf_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34739,
+    "cached_input_tokens": 33946,
+    "cache_write_tokens": 415,
+    "uncached_input_tokens": 378,
+    "output_tokens": 293,
+    "reasoning_tokens": 77,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033946,
+      "cache_write": 5.188e-05,
+      "output": 0.0001465
+    },
+    "total_cost_usd": 0.00057564,
+    "per_request": [
+      {
+        "response_id": "resp_05045b959de35a2f006b0a0a94f6d487d188f7cb72379e6bf0",
+        "timestamp": "2026-11-27T22:56:21+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_05045b959de35a2f006b0a0a95f4e487d1af1b2726555a4896",
+        "timestamp": "2026-11-27T22:56:23+00:00",
+        "input_tokens": 11563,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 171,
+        "output_tokens": 97,
+        "reasoning_tokens": 43
+      },
+      {
+        "response_id": "resp_05045b959de35a2f006b0a0a9795cc87d19a0838da82975a16",
+        "timestamp": "2026-11-27T22:56:25+00:00",
+        "input_tokens": 11784,
+        "cached_input_tokens": 11437,
+        "cache_write_tokens": 221,
+        "output_tokens": 168,
+        "reasoning_tokens": 34
+      }
+    ]
+  },
+  {
+    "run_id": "102e492a0057",
+    "timestamp": "2026-11-27T22:56:25+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34714,
+    "cached_input_tokens": 33958,
+    "cache_write_tokens": 378,
+    "uncached_input_tokens": 378,
+    "output_tokens": 192,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033958,
+      "cache_write": 4.725e-05,
+      "output": 9.6e-05
+    },
+    "total_cost_usd": 0.00052063,
+    "per_request": [
+      {
+        "response_id": "resp_0d5f5d5722818c93006b0a0a999c3487d1820796c0baa8da82",
+        "timestamp": "2026-11-27T22:56:26+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 24,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d5f5d5722818c93006b0a0a9a985487d19b87c80d96958636",
+        "timestamp": "2026-11-27T22:56:27+00:00",
+        "input_tokens": 11574,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 181,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d5f5d5722818c93006b0a0a9ba93487d1823a51f45463c40a",
+        "timestamp": "2026-11-27T22:56:29+00:00",
+        "input_tokens": 11747,
+        "cached_input_tokens": 11448,
+        "cache_write_tokens": 173,
+        "output_tokens": 111,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "6a3133190965",
+    "timestamp": "2026-11-27T22:56:29+00:00",
+    "document": "p09_westville_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 35892,
+    "cached_input_tokens": 34096,
+    "cache_write_tokens": 1418,
+    "uncached_input_tokens": 378,
+    "output_tokens": 1538,
+    "reasoning_tokens": 1324,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034096,
+      "cache_write": 0.00017725,
+      "output": 0.000769
+    },
+    "total_cost_usd": 0.00132501,
+    "per_request": [
+      {
+        "response_id": "resp_02cb91dcb0d0880f006b0a0a9dad5487d1b51927b8dc6c8912",
+        "timestamp": "2026-11-27T22:56:30+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 24,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_02cb91dcb0d0880f006b0a0a9ebdd487d18da2b6ed174477be",
+        "timestamp": "2026-11-27T22:56:38+00:00",
+        "input_tokens": 11712,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 319,
+        "output_tokens": 947,
+        "reasoning_tokens": 893
+      },
+      {
+        "response_id": "resp_02cb91dcb0d0880f006b0a0aa672fc87d1ad1dbd3f2978c1a8",
+        "timestamp": "2026-11-27T22:56:43+00:00",
+        "input_tokens": 12787,
+        "cached_input_tokens": 11586,
+        "cache_write_tokens": 1075,
+        "output_tokens": 562,
+        "reasoning_tokens": 431
+      }
+    ]
+  },
+  {
+    "run_id": "06d101a37d17",
+    "timestamp": "2026-11-27T22:56:43+00:00",
+    "document": "p10_eastrock_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34790,
+    "cached_input_tokens": 33977,
+    "cache_write_tokens": 435,
+    "uncached_input_tokens": 378,
+    "output_tokens": 229,
+    "reasoning_tokens": 35,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033977,
+      "cache_write": 5.438e-05,
+      "output": 0.0001145
+    },
+    "total_cost_usd": 0.00054645,
+    "per_request": [
+      {
+        "response_id": "resp_0ac9d1e6a0b19a69006b0a0aab668c87d1bc3ed1347e0158be",
+        "timestamp": "2026-11-27T22:56:44+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 24,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0ac9d1e6a0b19a69006b0a0aacabd087d1a7a9c7838d2b9da7",
+        "timestamp": "2026-11-27T22:56:45+00:00",
+        "input_tokens": 11593,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 200,
+        "output_tokens": 89,
+        "reasoning_tokens": 35
+      },
+      {
+        "response_id": "resp_0ac9d1e6a0b19a69006b0a0aae0dd887d1a62c04dcdec6922e",
+        "timestamp": "2026-11-27T22:56:47+00:00",
+        "input_tokens": 11804,
+        "cached_input_tokens": 11467,
+        "cache_write_tokens": 211,
+        "output_tokens": 111,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "99bfd091478d",
+    "timestamp": "2026-11-27T22:56:47+00:00",
+    "document": "p11_yorkst_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34645,
+    "cached_input_tokens": 33919,
+    "cache_write_tokens": 348,
+    "uncached_input_tokens": 378,
+    "output_tokens": 187,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033919,
+      "cache_write": 4.35e-05,
+      "output": 9.35e-05
+    },
+    "total_cost_usd": 0.00051399,
+    "per_request": [
+      {
+        "response_id": "resp_0a7e1a772a26d39a006b0a0aafcd7887d19659a9430a3aaf90",
+        "timestamp": "2026-11-27T22:56:48+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0a7e1a772a26d39a006b0a0ab0f07487d1866b79ed99ff5dce",
+        "timestamp": "2026-11-27T22:56:50+00:00",
+        "input_tokens": 11536,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 144,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0a7e1a772a26d39a006b0a0ab2640487d1809b2a03faf0d338",
+        "timestamp": "2026-11-27T22:56:54+00:00",
+        "input_tokens": 11717,
+        "cached_input_tokens": 11410,
+        "cache_write_tokens": 181,
+        "output_tokens": 107,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "2265a0e7305b",
+    "timestamp": "2026-11-27T22:56:54+00:00",
+    "document": "p12_bluehen_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34722,
+    "cached_input_tokens": 33943,
+    "cache_write_tokens": 401,
+    "uncached_input_tokens": 378,
+    "output_tokens": 286,
+    "reasoning_tokens": 60,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033943,
+      "cache_write": 5.012e-05,
+      "output": 0.000143
+    },
+    "total_cost_usd": 0.00057036,
+    "per_request": [
+      {
+        "response_id": "resp_089cade2a8be0a0a006b0a0ab66eec87d1a1c99edd9ffe5f22",
+        "timestamp": "2026-11-27T22:56:55+00:00",
+        "input_tokens": 11391,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 22,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_089cade2a8be0a0a006b0a0ab7914087d1a4c523945b6a6254",
+        "timestamp": "2026-11-27T22:56:57+00:00",
+        "input_tokens": 11561,
+        "cached_input_tokens": 11265,
+        "cache_write_tokens": 170,
+        "output_tokens": 86,
+        "reasoning_tokens": 33
+      },
+      {
+        "response_id": "resp_089cade2a8be0a0a006b0a0ab9354487d196e62f13a2ef58f2",
+        "timestamp": "2026-11-27T22:56:59+00:00",
+        "input_tokens": 11770,
+        "cached_input_tokens": 11435,
+        "cache_write_tokens": 209,
+        "output_tokens": 173,
+        "reasoning_tokens": 27
+      }
+    ]
+  },
+  {
+    "run_id": "ad3b38882cd2",
+    "timestamp": "2026-11-27T22:56:59+00:00",
+    "document": "p01_bluehen_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 34706,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 34706,
+    "output_tokens": 204,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 0.0034706,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 0.000102
+    },
+    "total_cost_usd": 0.0035726,
+    "per_request": [
+      {
+        "response_id": "resp_04a810ceba3317e4006b0a0abb773c87d18eea7e35bce57a1d",
+        "timestamp": "2026-11-27T22:57:00+00:00",
+        "input_tokens": 11391,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_04a810ceba3317e4006b0a0abc9cc087d1869fc25ea7a24144",
+        "timestamp": "2026-11-27T22:57:02+00:00",
+        "input_tokens": 11571,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 50,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_04a810ceba3317e4006b0a0abe1a7c87d185de35b27499910f",
+        "timestamp": "2026-11-27T22:57:03+00:00",
+        "input_tokens": 11744,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 127,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "5dda98a41825",
+    "timestamp": "2026-11-27T22:57:03+00:00",
+    "document": "p02_elmcity_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 34752,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 34752,
+    "output_tokens": 254,
+    "reasoning_tokens": 35,
+    "cost_usd": {
+      "uncached_input": 0.0034752,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 0.000127
+    },
+    "total_cost_usd": 0.0036022,
+    "per_request": [
+      {
+        "response_id": "resp_0efb96d4399be08a006b0a0abfdbb887d1a0c6f4bd9e07f0a0",
+        "timestamp": "2026-11-27T22:57:05+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0efb96d4399be08a006b0a0ac1c8b887d1b893dab052aa0250",
+        "timestamp": "2026-11-27T22:57:08+00:00",
+        "input_tokens": 11574,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 89,
+        "reasoning_tokens": 35
+      },
+      {
+        "response_id": "resp_0efb96d4399be08a006b0a0ac44ab487d18122053c300a2834",
+        "timestamp": "2026-11-27T22:57:13+00:00",
+        "input_tokens": 11786,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 137,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "f3c093dcaebf",
+    "timestamp": "2026-11-27T22:57:13+00:00",
+    "document": "p03_ivyprint_catalog.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 34981,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 34981,
+    "output_tokens": 584,
+    "reasoning_tokens": 346,
+    "cost_usd": {
+      "uncached_input": 0.0034981,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 0.000292
+    },
+    "total_cost_usd": 0.0037901,
+    "per_request": [
+      {
+        "response_id": "resp_0d777b99a0b96de4006b0a0ac973c487d1a29413b612c64c73",
+        "timestamp": "2026-11-27T22:57:15+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d777b99a0b96de4006b0a0acc04ac87d198d427734735e02d",
+        "timestamp": "2026-11-27T22:57:21+00:00",
+        "input_tokens": 11572,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 323,
+        "reasoning_tokens": 269
+      },
+      {
+        "response_id": "resp_0d777b99a0b96de4006b0a0ad1420487d186f5120b9bc5d35c",
+        "timestamp": "2026-11-27T22:57:24+00:00",
+        "input_tokens": 12017,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 233,
+        "reasoning_tokens": 77
+      }
+    ]
+  },
+  {
+    "run_id": "1c46cf545d86",
+    "timestamp": "2026-11-27T22:57:24+00:00",
+    "document": "p04_harborstitch_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 34700,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 34700,
+    "output_tokens": 235,
+    "reasoning_tokens": 37,
+    "cost_usd": {
+      "uncached_input": 0.00347,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 0.0001175
+    },
+    "total_cost_usd": 0.0035875,
+    "per_request": [
+      {
+        "response_id": "resp_0a9ec3c2a5a99def006b0a0ad4377087d1a62a719523d64516",
+        "timestamp": "2026-11-27T22:57:25+00:00",
+        "input_tokens": 11394,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 30,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0a9ec3c2a5a99def006b0a0ad54b3c87d1a57755173183181f",
+        "timestamp": "2026-11-27T22:57:26+00:00",
+        "input_tokens": 11564,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 53,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0a9ec3c2a5a99def006b0a0ad69ec487d18aa4caacd7c44035",
+        "timestamp": "2026-11-27T22:57:28+00:00",
+        "input_tokens": 11742,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 152,
+        "reasoning_tokens": 37
+      }
+    ]
+  },
+  {
+    "run_id": "b2d4d4ac8c6d",
+    "timestamp": "2026-11-27T22:57:28+00:00",
+    "document": "p05_maplemills_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 34661,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 34661,
+    "output_tokens": 195,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 0.0034661,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 9.75e-05
+    },
+    "total_cost_usd": 0.0035636,
+    "per_request": [
+      {
+        "response_id": "resp_08eebf3fda0028a4006b0a0ad8a33487d1816ff956d76a7c15",
+        "timestamp": "2026-11-27T22:57:29+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_08eebf3fda0028a4006b0a0ad9c36887d1a1e259c0421fd7bd",
+        "timestamp": "2026-11-27T22:57:30+00:00",
+        "input_tokens": 11544,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_08eebf3fda0028a4006b0a0adb0f6c87d1a46ccaf955e7b6d5",
+        "timestamp": "2026-11-27T22:57:32+00:00",
+        "input_tokens": 11725,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 115,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "4ca91d564fb8",
+    "timestamp": "2026-11-27T22:57:32+00:00",
+    "document": "p06_qtextile_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 34815,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 34815,
+    "output_tokens": 311,
+    "reasoning_tokens": 89,
+    "cost_usd": {
+      "uncached_input": 0.0034815,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 0.0001555
+    },
+    "total_cost_usd": 0.003637,
+    "per_request": [
+      {
+        "response_id": "resp_040962f5e9dd27e7006b0a0adcd5a487d1958bae893f47534b",
+        "timestamp": "2026-11-27T22:57:33+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_040962f5e9dd27e7006b0a0adde68c87d1a2c6b73d1bf35797",
+        "timestamp": "2026-11-27T22:57:35+00:00",
+        "input_tokens": 11588,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 94,
+        "reasoning_tokens": 38
+      },
+      {
+        "response_id": "resp_040962f5e9dd27e7006b0a0adf5f9087d18606f1f7c0bc18f0",
+        "timestamp": "2026-11-27T22:57:37+00:00",
+        "input_tokens": 11835,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 189,
+        "reasoning_tokens": 51
+      }
+    ]
+  },
+  {
+    "run_id": "5fee79f92fc9",
+    "timestamp": "2026-11-27T22:57:37+00:00",
+    "document": "p07_longwharf_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 34765,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 34765,
+    "output_tokens": 277,
+    "reasoning_tokens": 69,
+    "cost_usd": {
+      "uncached_input": 0.0034765,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 0.0001385
+    },
+    "total_cost_usd": 0.003615,
+    "per_request": [
+      {
+        "response_id": "resp_02fda4c68cc09562006b0a0ae1be0087d1829386d8357c0c1a",
+        "timestamp": "2026-11-27T22:57:38+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_02fda4c68cc09562006b0a0ae2cab487d196986465d68a29a2",
+        "timestamp": "2026-11-27T22:57:41+00:00",
+        "input_tokens": 11563,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 123,
+        "reasoning_tokens": 69
+      },
+      {
+        "response_id": "resp_02fda4c68cc09562006b0a0ae524e087d18b509c21ba4695f2",
+        "timestamp": "2026-11-27T22:57:43+00:00",
+        "input_tokens": 11810,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 126,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "a7454043d3d4",
+    "timestamp": "2026-11-27T22:57:43+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 34714,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 34714,
+    "output_tokens": 228,
+    "reasoning_tokens": 34,
+    "cost_usd": {
+      "uncached_input": 0.0034714,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 0.000114
+    },
+    "total_cost_usd": 0.0035854,
+    "per_request": [
+      {
+        "response_id": "resp_03b58116dabe5c7e006b0a0ae7870487d19901031d3aa34172",
+        "timestamp": "2026-11-27T22:57:44+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_03b58116dabe5c7e006b0a0ae8762487d19b8df7b4f275a1ca",
+        "timestamp": "2026-11-27T22:57:45+00:00",
+        "input_tokens": 11574,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_03b58116dabe5c7e006b0a0ae9973887d1aa583e78db0de443",
+        "timestamp": "2026-11-27T22:57:47+00:00",
+        "input_tokens": 11747,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 147,
+        "reasoning_tokens": 34
+      }
+    ]
+  },
+  {
+    "run_id": "8098fee2d420",
+    "timestamp": "2026-11-27T22:57:47+00:00",
+    "document": "p09_westville_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 35441,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 35441,
+    "output_tokens": 725,
+    "reasoning_tokens": 490,
+    "cost_usd": {
+      "uncached_input": 0.0035441,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 0.0003625
+    },
+    "total_cost_usd": 0.0039066,
+    "per_request": [
+      {
+        "response_id": "resp_085393cee100b395006b0a0aeb610487d19be6fdd64b7759df",
+        "timestamp": "2026-11-27T22:57:48+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_085393cee100b395006b0a0aec503487d1bc60ed79993b9cc3",
+        "timestamp": "2026-11-27T22:57:52+00:00",
+        "input_tokens": 11712,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 502,
+        "reasoning_tokens": 448
+      },
+      {
+        "response_id": "resp_085393cee100b395006b0a0af09e3887d194f715b4b02ee839",
+        "timestamp": "2026-11-27T22:57:54+00:00",
+        "input_tokens": 12336,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 194,
+        "reasoning_tokens": 42
+      }
+    ]
+  },
+  {
+    "run_id": "e40741295e3b",
+    "timestamp": "2026-11-27T22:57:54+00:00",
+    "document": "p10_eastrock_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 34753,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 34753,
+    "output_tokens": 271,
+    "reasoning_tokens": 43,
+    "cost_usd": {
+      "uncached_input": 0.0034753,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 0.0001355
+    },
+    "total_cost_usd": 0.0036108,
+    "per_request": [
+      {
+        "response_id": "resp_00aac862d2cd113f006b0a0af2d4b087d1b4b0ad7776a7e841",
+        "timestamp": "2026-11-27T22:57:55+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_00aac862d2cd113f006b0a0af3dd5887d1967073de4901367f",
+        "timestamp": "2026-11-27T22:57:57+00:00",
+        "input_tokens": 11593,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_00aac862d2cd113f006b0a0af525a487d1bf428f0fc3eceb09",
+        "timestamp": "2026-11-27T22:57:59+00:00",
+        "input_tokens": 11767,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 190,
+        "reasoning_tokens": 43
+      }
+    ]
+  },
+  {
+    "run_id": "ccbf5c9f1106",
+    "timestamp": "2026-11-27T22:57:59+00:00",
+    "document": "p11_yorkst_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 34645,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 34645,
+    "output_tokens": 205,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 0.0034645,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 0.0001025
+    },
+    "total_cost_usd": 0.003567,
+    "per_request": [
+      {
+        "response_id": "resp_0d65e9150f152c78006b0a0af7664087d1a271c07debfcce7b",
+        "timestamp": "2026-11-27T22:58:00+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d65e9150f152c78006b0a0af84f0c87d181720f6ab8b89dca",
+        "timestamp": "2026-11-27T22:58:01+00:00",
+        "input_tokens": 11536,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d65e9150f152c78006b0a0af9b9d487d1bfa4d0839f25027a",
+        "timestamp": "2026-11-27T22:58:03+00:00",
+        "input_tokens": 11717,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 125,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "07948f487eba",
+    "timestamp": "2026-11-27T22:58:03+00:00",
+    "document": "p12_bluehen_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": false,
+    "model_requests": 3,
+    "input_tokens": 34687,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 34687,
+    "output_tokens": 223,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 0.0034687,
+      "cached_input": 0.0,
+      "cache_write": 0.0,
+      "output": 0.0001115
+    },
+    "total_cost_usd": 0.0035802,
+    "per_request": [
+      {
+        "response_id": "resp_0c59b4ab7e537cab006b0a0afb8e9887d19f21339464c0239e",
+        "timestamp": "2026-11-27T22:58:04+00:00",
+        "input_tokens": 11391,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0c59b4ab7e537cab006b0a0afc8a6487d1a73ccffeda269504",
+        "timestamp": "2026-11-27T22:58:05+00:00",
+        "input_tokens": 11561,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 51,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0c59b4ab7e537cab006b0a0afdd3d487d1b8b184525f239413",
+        "timestamp": "2026-11-27T22:58:07+00:00",
+        "input_tokens": 11735,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 145,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "f71e8d0ce1e9",
+    "timestamp": "2026-11-27T23:03:25+00:00",
+    "document": "p01_bluehen_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34744,
+    "cached_input_tokens": 34155,
+    "cache_write_tokens": 211,
+    "uncached_input_tokens": 378,
+    "output_tokens": 222,
+    "reasoning_tokens": 36,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034155,
+      "cache_write": 2.638e-05,
+      "output": 0.000111
+    },
+    "total_cost_usd": 0.00051672,
+    "per_request": [
+      {
+        "response_id": "resp_0158b2fc9decbd23006b0a0c3e440487d19abace973cbe7bcd",
+        "timestamp": "2026-11-27T23:03:27+00:00",
+        "input_tokens": 11391,
+        "cached_input_tokens": 11265,
+        "cache_write_tokens": 0,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0158b2fc9decbd23006b0a0c3f6a7c87d1ab6b711997db46c8",
+        "timestamp": "2026-11-27T23:03:28+00:00",
+        "input_tokens": 11571,
+        "cached_input_tokens": 11445,
+        "cache_write_tokens": 0,
+        "output_tokens": 88,
+        "reasoning_tokens": 36
+      },
+      {
+        "response_id": "resp_0158b2fc9decbd23006b0a0c40e85087d1bc6d3dc3ffb6fe1f",
+        "timestamp": "2026-11-27T23:03:30+00:00",
+        "input_tokens": 11782,
+        "cached_input_tokens": 11445,
+        "cache_write_tokens": 211,
+        "output_tokens": 107,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "85fca530da1c",
+    "timestamp": "2026-11-27T23:03:30+00:00",
+    "document": "p02_elmcity_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34759,
+    "cached_input_tokens": 34162,
+    "cache_write_tokens": 219,
+    "uncached_input_tokens": 378,
+    "output_tokens": 255,
+    "reasoning_tokens": 42,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034162,
+      "cache_write": 2.738e-05,
+      "output": 0.0001275
+    },
+    "total_cost_usd": 0.0005343,
+    "per_request": [
+      {
+        "response_id": "resp_0703baf91fdcbad2006b0a0c43a0ac87d1a851b5d9b3133ce3",
+        "timestamp": "2026-11-27T23:03:32+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0703baf91fdcbad2006b0a0c45822487d1b0b2a4d64847ddb4",
+        "timestamp": "2026-11-27T23:03:34+00:00",
+        "input_tokens": 11574,
+        "cached_input_tokens": 11448,
+        "cache_write_tokens": 0,
+        "output_tokens": 96,
+        "reasoning_tokens": 42
+      },
+      {
+        "response_id": "resp_0703baf91fdcbad2006b0a0c4718b887d19cdf070793ff480b",
+        "timestamp": "2026-11-27T23:03:36+00:00",
+        "input_tokens": 11793,
+        "cached_input_tokens": 11448,
+        "cache_write_tokens": 219,
+        "output_tokens": 131,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "028352974f93",
+    "timestamp": "2026-11-27T23:03:36+00:00",
+    "document": "p03_ivyprint_catalog.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34941,
+    "cached_input_tokens": 34158,
+    "cache_write_tokens": 405,
+    "uncached_input_tokens": 378,
+    "output_tokens": 537,
+    "reasoning_tokens": 296,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034158,
+      "cache_write": 5.062e-05,
+      "output": 0.0002685
+    },
+    "total_cost_usd": 0.0006985,
+    "per_request": [
+      {
+        "response_id": "resp_0d23cbe3ad8eb9c4006b0a0c4a6c2887d185c14f2b0a02d62b",
+        "timestamp": "2026-11-27T23:03:39+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d23cbe3ad8eb9c4006b0a0c4b807487d18801de4b1303152b",
+        "timestamp": "2026-11-27T23:03:41+00:00",
+        "input_tokens": 11572,
+        "cached_input_tokens": 11446,
+        "cache_write_tokens": 0,
+        "output_tokens": 283,
+        "reasoning_tokens": 229
+      },
+      {
+        "response_id": "resp_0d23cbe3ad8eb9c4006b0a0c4e1a2087d18dd81674a5075bd1",
+        "timestamp": "2026-11-27T23:03:44+00:00",
+        "input_tokens": 11977,
+        "cached_input_tokens": 11446,
+        "cache_write_tokens": 405,
+        "output_tokens": 226,
+        "reasoning_tokens": 67
+      }
+    ]
+  },
+  {
+    "run_id": "db0977106ddc",
+    "timestamp": "2026-11-27T23:03:44+00:00",
+    "document": "p04_harborstitch_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34700,
+    "cached_input_tokens": 34322,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 378,
+    "output_tokens": 215,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034322,
+      "cache_write": 0.0,
+      "output": 0.0001075
+    },
+    "total_cost_usd": 0.00048852,
+    "per_request": [
+      {
+        "response_id": "resp_09ac8442f8d0fe17006b0a0c50c35087d1a22068c0a279fc16",
+        "timestamp": "2026-11-27T23:03:45+00:00",
+        "input_tokens": 11394,
+        "cached_input_tokens": 11268,
+        "cache_write_tokens": 0,
+        "output_tokens": 30,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_09ac8442f8d0fe17006b0a0c51b32487d1b7fc36c13f43fc76",
+        "timestamp": "2026-11-27T23:03:46+00:00",
+        "input_tokens": 11564,
+        "cached_input_tokens": 11438,
+        "cache_write_tokens": 0,
+        "output_tokens": 53,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_09ac8442f8d0fe17006b0a0c52c3f887d1a5ca686b978cc21c",
+        "timestamp": "2026-11-27T23:03:48+00:00",
+        "input_tokens": 11742,
+        "cached_input_tokens": 11616,
+        "cache_write_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "cb22ae7c089b",
+    "timestamp": "2026-11-27T23:03:48+00:00",
+    "document": "p05_maplemills_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34716,
+    "cached_input_tokens": 34102,
+    "cache_write_tokens": 236,
+    "uncached_input_tokens": 378,
+    "output_tokens": 266,
+    "reasoning_tokens": 84,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034102,
+      "cache_write": 2.95e-05,
+      "output": 0.000133
+    },
+    "total_cost_usd": 0.00054132,
+    "per_request": [
+      {
+        "response_id": "resp_073cfb6d71790280006b0a0c54717887d1ad6b87efce78efac",
+        "timestamp": "2026-11-27T23:03:49+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_073cfb6d71790280006b0a0c55616487d1b0304e1c3775cbe2",
+        "timestamp": "2026-11-27T23:03:50+00:00",
+        "input_tokens": 11544,
+        "cached_input_tokens": 11418,
+        "cache_write_tokens": 0,
+        "output_tokens": 107,
+        "reasoning_tokens": 53
+      },
+      {
+        "response_id": "resp_073cfb6d71790280006b0a0c56ce2887d1bb7a8ea817c5b348",
+        "timestamp": "2026-11-27T23:03:52+00:00",
+        "input_tokens": 11780,
+        "cached_input_tokens": 11418,
+        "cache_write_tokens": 236,
+        "output_tokens": 131,
+        "reasoning_tokens": 31
+      }
+    ]
+  },
+  {
+    "run_id": "72e7b7c230ae",
+    "timestamp": "2026-11-27T23:03:52+00:00",
+    "document": "p06_qtextile_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34814,
+    "cached_input_tokens": 34190,
+    "cache_write_tokens": 246,
+    "uncached_input_tokens": 378,
+    "output_tokens": 300,
+    "reasoning_tokens": 82,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.0003419,
+      "cache_write": 3.075e-05,
+      "output": 0.00015
+    },
+    "total_cost_usd": 0.00056045,
+    "per_request": [
+      {
+        "response_id": "resp_0e10af79aad88b63006b0a0c587c7c87d1880edcc0387efe0b",
+        "timestamp": "2026-11-27T23:03:53+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0e10af79aad88b63006b0a0c594c6887d19b5e40467e2c36dd",
+        "timestamp": "2026-11-27T23:03:54+00:00",
+        "input_tokens": 11588,
+        "cached_input_tokens": 11462,
+        "cache_write_tokens": 0,
+        "output_tokens": 93,
+        "reasoning_tokens": 37
+      },
+      {
+        "response_id": "resp_0e10af79aad88b63006b0a0c5c08ec87d1a2e3f629e41a1b19",
+        "timestamp": "2026-11-27T23:03:58+00:00",
+        "input_tokens": 11834,
+        "cached_input_tokens": 11462,
+        "cache_write_tokens": 246,
+        "output_tokens": 179,
+        "reasoning_tokens": 45
+      }
+    ]
+  },
+  {
+    "run_id": "73a94df7fd41",
+    "timestamp": "2026-11-27T23:03:58+00:00",
+    "document": "p07_longwharf_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34734,
+    "cached_input_tokens": 34140,
+    "cache_write_tokens": 216,
+    "uncached_input_tokens": 378,
+    "output_tokens": 297,
+    "reasoning_tokens": 87,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.0003414,
+      "cache_write": 2.7e-05,
+      "output": 0.0001485
+    },
+    "total_cost_usd": 0.0005547,
+    "per_request": [
+      {
+        "response_id": "resp_0b2ee6a4ad11e3be006b0a0c61a86887d1a60e935508be71dd",
+        "timestamp": "2026-11-27T23:04:02+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0b2ee6a4ad11e3be006b0a0c64e62487d198906262dd9f6052",
+        "timestamp": "2026-11-27T23:04:06+00:00",
+        "input_tokens": 11563,
+        "cached_input_tokens": 11437,
+        "cache_write_tokens": 0,
+        "output_tokens": 92,
+        "reasoning_tokens": 38
+      },
+      {
+        "response_id": "resp_0b2ee6a4ad11e3be006b0a0c67aa9487d18dd15a5a7377e27e",
+        "timestamp": "2026-11-27T23:04:10+00:00",
+        "input_tokens": 11779,
+        "cached_input_tokens": 11437,
+        "cache_write_tokens": 216,
+        "output_tokens": 177,
+        "reasoning_tokens": 49
+      }
+    ]
+  },
+  {
+    "run_id": "c2b92c4e8371",
+    "timestamp": "2026-11-27T23:04:10+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34714,
+    "cached_input_tokens": 34336,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 378,
+    "output_tokens": 187,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034336,
+      "cache_write": 0.0,
+      "output": 9.35e-05
+    },
+    "total_cost_usd": 0.00047466,
+    "per_request": [
+      {
+        "response_id": "resp_060f722d74338d58006b0a0c6b802c87d18b18b6d35ed42b3c",
+        "timestamp": "2026-11-27T23:04:12+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_060f722d74338d58006b0a0c6ece5887d1b92dad70731cdb18",
+        "timestamp": "2026-11-27T23:04:16+00:00",
+        "input_tokens": 11574,
+        "cached_input_tokens": 11448,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_060f722d74338d58006b0a0c70ac5887d1a60340ced823f482",
+        "timestamp": "2026-11-27T23:04:18+00:00",
+        "input_tokens": 11747,
+        "cached_input_tokens": 11621,
+        "cache_write_tokens": 0,
+        "output_tokens": 106,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "432280075e82",
+    "timestamp": "2026-11-27T23:04:18+00:00",
+    "document": "p09_westville_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 35224,
+    "cached_input_tokens": 34439,
+    "cache_write_tokens": 407,
+    "uncached_input_tokens": 378,
+    "output_tokens": 497,
+    "reasoning_tokens": 270,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034439,
+      "cache_write": 5.088e-05,
+      "output": 0.0002485
+    },
+    "total_cost_usd": 0.00068156,
+    "per_request": [
+      {
+        "response_id": "resp_05029bca7ed2d79d006b0a0c75659c87d196a4df6ecbb446e0",
+        "timestamp": "2026-11-27T23:04:22+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_05029bca7ed2d79d006b0a0c7663b487d19bafb9742be57cd5",
+        "timestamp": "2026-11-27T23:04:24+00:00",
+        "input_tokens": 11712,
+        "cached_input_tokens": 11586,
+        "cache_write_tokens": 0,
+        "output_tokens": 285,
+        "reasoning_tokens": 231
+      },
+      {
+        "response_id": "resp_05029bca7ed2d79d006b0a0c7919e887d1bac304caf4fef376",
+        "timestamp": "2026-11-27T23:04:27+00:00",
+        "input_tokens": 12119,
+        "cached_input_tokens": 11586,
+        "cache_write_tokens": 407,
+        "output_tokens": 183,
+        "reasoning_tokens": 39
+      }
+    ]
+  },
+  {
+    "run_id": "324ba010d4f1",
+    "timestamp": "2026-11-27T23:04:27+00:00",
+    "document": "p10_eastrock_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34753,
+    "cached_input_tokens": 34201,
+    "cache_write_tokens": 174,
+    "uncached_input_tokens": 378,
+    "output_tokens": 222,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034201,
+      "cache_write": 2.175e-05,
+      "output": 0.000111
+    },
+    "total_cost_usd": 0.00051256,
+    "per_request": [
+      {
+        "response_id": "resp_00f1700035169db1006b0a0c7b326487d19ee33e85ed971a6d",
+        "timestamp": "2026-11-27T23:04:28+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_00f1700035169db1006b0a0c7c27c887d1a7c409f421bd23b4",
+        "timestamp": "2026-11-27T23:04:29+00:00",
+        "input_tokens": 11593,
+        "cached_input_tokens": 11467,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_00f1700035169db1006b0a0c7d67ec87d18f4fd9da245eb99f",
+        "timestamp": "2026-11-27T23:04:31+00:00",
+        "input_tokens": 11767,
+        "cached_input_tokens": 11467,
+        "cache_write_tokens": 174,
+        "output_tokens": 141,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "03f126e66bf7",
+    "timestamp": "2026-11-27T23:04:31+00:00",
+    "document": "p11_yorkst_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34701,
+    "cached_input_tokens": 34086,
+    "cache_write_tokens": 237,
+    "uncached_input_tokens": 378,
+    "output_tokens": 278,
+    "reasoning_tokens": 84,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034086,
+      "cache_write": 2.962e-05,
+      "output": 0.000139
+    },
+    "total_cost_usd": 0.00054729,
+    "per_request": [
+      {
+        "response_id": "resp_05583a68d4e4e454006b0a0c7f3eb887d1a3e3484ca776f5dc",
+        "timestamp": "2026-11-27T23:04:32+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_05583a68d4e4e454006b0a0c803da887d196782e9311433831",
+        "timestamp": "2026-11-27T23:04:33+00:00",
+        "input_tokens": 11536,
+        "cached_input_tokens": 11410,
+        "cache_write_tokens": 0,
+        "output_tokens": 108,
+        "reasoning_tokens": 54
+      },
+      {
+        "response_id": "resp_05583a68d4e4e454006b0a0c81bac887d19e9cc1fb84811d17",
+        "timestamp": "2026-11-27T23:04:35+00:00",
+        "input_tokens": 11773,
+        "cached_input_tokens": 11410,
+        "cache_write_tokens": 237,
+        "output_tokens": 142,
+        "reasoning_tokens": 30
+      }
+    ]
+  },
+  {
+    "run_id": "b8357ff29ed0",
+    "timestamp": "2026-11-27T23:04:35+00:00",
+    "document": "p12_bluehen_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "model_requests": 3,
+    "input_tokens": 34720,
+    "cached_input_tokens": 34135,
+    "cache_write_tokens": 207,
+    "uncached_input_tokens": 378,
+    "output_tokens": 284,
+    "reasoning_tokens": 66,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034135,
+      "cache_write": 2.587e-05,
+      "output": 0.000142
+    },
+    "total_cost_usd": 0.00054703,
+    "per_request": [
+      {
+        "response_id": "resp_00375b0a685728c2006b0a0c8387fc87d1b4916a793d13a023",
+        "timestamp": "2026-11-27T23:04:36+00:00",
+        "input_tokens": 11391,
+        "cached_input_tokens": 11265,
+        "cache_write_tokens": 0,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_00375b0a685728c2006b0a0c845e0487d1a54a4882e3c6e300",
+        "timestamp": "2026-11-27T23:04:37+00:00",
+        "input_tokens": 11561,
+        "cached_input_tokens": 11435,
+        "cache_write_tokens": 0,
+        "output_tokens": 84,
+        "reasoning_tokens": 31
+      },
+      {
+        "response_id": "resp_00375b0a685728c2006b0a0c85b0f887d19ac4427cb8a4fbe0",
+        "timestamp": "2026-11-27T23:04:39+00:00",
+        "input_tokens": 11768,
+        "cached_input_tokens": 11435,
+        "cache_write_tokens": 207,
+        "output_tokens": 173,
+        "reasoning_tokens": 35
+      }
+    ]
+  },
+  {
+    "run_id": "a83427d15b28",
+    "timestamp": "2026-11-27T23:18:51+00:00",
+    "document": "p09_westville_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11675,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 11549,
+    "uncached_input_tokens": 126,
+    "output_tokens": 138,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.0,
+      "cache_write": 0.00144363,
+      "output": 6.9e-05
+    },
+    "total_cost_usd": 0.00152523,
+    "per_request": [
+      {
+        "response_id": "resp_0043ce13c287ccd8006b0a0fdc105c87d1bdf2337dc89a9c59",
+        "timestamp": "2026-11-27T23:18:54+00:00",
+        "input_tokens": 11675,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 11549,
+        "output_tokens": 138,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "b82170d9ca04",
+    "timestamp": "2026-11-27T23:19:54+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34714,
+    "cached_input_tokens": 34336,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 378,
+    "output_tokens": 212,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034336,
+      "cache_write": 0.0,
+      "output": 0.000106
+    },
+    "total_cost_usd": 0.00048716,
+    "per_request": [
+      {
+        "response_id": "resp_048f44db51cb55f3006b0a101a983c87d1b47de87beaffe2a9",
+        "timestamp": "2026-11-27T23:19:56+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_048f44db51cb55f3006b0a101c429487d1a0c7fd63cb8a3555",
+        "timestamp": "2026-11-27T23:19:57+00:00",
+        "input_tokens": 11574,
+        "cached_input_tokens": 11448,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_048f44db51cb55f3006b0a101d95b487d1b5f62bf5a93d086b",
+        "timestamp": "2026-11-27T23:19:59+00:00",
+        "input_tokens": 11747,
+        "cached_input_tokens": 11621,
+        "cache_write_tokens": 0,
+        "output_tokens": 131,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "184bf6e94aba",
+    "timestamp": "2026-11-27T23:19:59+00:00",
+    "document": "p01_bluehen_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34741,
+    "cached_input_tokens": 34155,
+    "cache_write_tokens": 208,
+    "uncached_input_tokens": 378,
+    "output_tokens": 253,
+    "reasoning_tokens": 65,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034155,
+      "cache_write": 2.6e-05,
+      "output": 0.0001265
+    },
+    "total_cost_usd": 0.00053185,
+    "per_request": [
+      {
+        "response_id": "resp_01e930cfab13184f006b0a101f581c87d1b9d9d79575ea1925",
+        "timestamp": "2026-11-27T23:20:00+00:00",
+        "input_tokens": 11391,
+        "cached_input_tokens": 11265,
+        "cache_write_tokens": 0,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_01e930cfab13184f006b0a102073c487d1974037660037fdc8",
+        "timestamp": "2026-11-27T23:20:01+00:00",
+        "input_tokens": 11571,
+        "cached_input_tokens": 11445,
+        "cache_write_tokens": 0,
+        "output_tokens": 85,
+        "reasoning_tokens": 33
+      },
+      {
+        "response_id": "resp_01e930cfab13184f006b0a1021ddb887d1b9eac89bb3fa1eeb",
+        "timestamp": "2026-11-27T23:20:03+00:00",
+        "input_tokens": 11779,
+        "cached_input_tokens": 11445,
+        "cache_write_tokens": 208,
+        "output_tokens": 141,
+        "reasoning_tokens": 32
+      }
+    ]
+  },
+  {
+    "run_id": "4d8f5ea64439",
+    "timestamp": "2026-11-27T23:20:03+00:00",
+    "document": "p02_elmcity_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34755,
+    "cached_input_tokens": 34162,
+    "cache_write_tokens": 215,
+    "uncached_input_tokens": 378,
+    "output_tokens": 285,
+    "reasoning_tokens": 74,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034162,
+      "cache_write": 2.687e-05,
+      "output": 0.0001425
+    },
+    "total_cost_usd": 0.0005488,
+    "per_request": [
+      {
+        "response_id": "resp_0eb8fcffe704accb006b0a1023f08087d1beb839a8f6b0520f",
+        "timestamp": "2026-11-27T23:20:04+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0eb8fcffe704accb006b0a1025104887d19b739ee49e247786",
+        "timestamp": "2026-11-27T23:20:06+00:00",
+        "input_tokens": 11574,
+        "cached_input_tokens": 11448,
+        "cache_write_tokens": 0,
+        "output_tokens": 92,
+        "reasoning_tokens": 38
+      },
+      {
+        "response_id": "resp_0eb8fcffe704accb006b0a1026800087d18be5e763324335e1",
+        "timestamp": "2026-11-27T23:20:08+00:00",
+        "input_tokens": 11789,
+        "cached_input_tokens": 11448,
+        "cache_write_tokens": 215,
+        "output_tokens": 165,
+        "reasoning_tokens": 36
+      }
+    ]
+  },
+  {
+    "run_id": "cbc91c1d07bf",
+    "timestamp": "2026-11-27T23:20:08+00:00",
+    "document": "p03_ivyprint_catalog.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34971,
+    "cached_input_tokens": 34158,
+    "cache_write_tokens": 435,
+    "uncached_input_tokens": 378,
+    "output_tokens": 622,
+    "reasoning_tokens": 385,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034158,
+      "cache_write": 5.438e-05,
+      "output": 0.000311
+    },
+    "total_cost_usd": 0.00074475,
+    "per_request": [
+      {
+        "response_id": "resp_0744db7c9c0d194e006b0a1029b71087d1a54daa56cd05b99f",
+        "timestamp": "2026-11-27T23:20:10+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0744db7c9c0d194e006b0a102aab7887d19dd9d6e7e7df874c",
+        "timestamp": "2026-11-27T23:20:13+00:00",
+        "input_tokens": 11572,
+        "cached_input_tokens": 11446,
+        "cache_write_tokens": 0,
+        "output_tokens": 313,
+        "reasoning_tokens": 259
+      },
+      {
+        "response_id": "resp_0744db7c9c0d194e006b0a102d7f2087d1a4ae98939afd1e34",
+        "timestamp": "2026-11-27T23:20:16+00:00",
+        "input_tokens": 12007,
+        "cached_input_tokens": 11446,
+        "cache_write_tokens": 435,
+        "output_tokens": 281,
+        "reasoning_tokens": 126
+      }
+    ]
+  },
+  {
+    "run_id": "ab094f886d1d",
+    "timestamp": "2026-11-27T23:20:16+00:00",
+    "document": "p04_harborstitch_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 2,
+    "input_tokens": 22958,
+    "cached_input_tokens": 22706,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 252,
+    "output_tokens": 223,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 2.52e-05,
+      "cached_input": 0.00022706,
+      "cache_write": 0.0,
+      "output": 0.0001115
+    },
+    "total_cost_usd": 0.00036376,
+    "per_request": [
+      {
+        "response_id": "resp_04e67bc91e0adea1006b0a103056a487d1aabdecf65c1e18dc",
+        "timestamp": "2026-11-27T23:20:17+00:00",
+        "input_tokens": 11394,
+        "cached_input_tokens": 11268,
+        "cache_write_tokens": 0,
+        "output_tokens": 30,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_04e67bc91e0adea1006b0a1031546087d1972529a584dd8dd4",
+        "timestamp": "2026-11-27T23:20:19+00:00",
+        "input_tokens": 11564,
+        "cached_input_tokens": 11438,
+        "cache_write_tokens": 0,
+        "output_tokens": 193,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "9feff27e884d",
+    "timestamp": "2026-11-27T23:20:19+00:00",
+    "document": "p05_maplemills_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34689,
+    "cached_input_tokens": 34102,
+    "cache_write_tokens": 209,
+    "uncached_input_tokens": 378,
+    "output_tokens": 244,
+    "reasoning_tokens": 58,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034102,
+      "cache_write": 2.613e-05,
+      "output": 0.000122
+    },
+    "total_cost_usd": 0.00052695,
+    "per_request": [
+      {
+        "response_id": "resp_069955eb1bc53f21006b0a1033741c87d19c153aa03cc1898d",
+        "timestamp": "2026-11-27T23:20:20+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_069955eb1bc53f21006b0a1034605487d19feb3672ffef8183",
+        "timestamp": "2026-11-27T23:20:21+00:00",
+        "input_tokens": 11544,
+        "cached_input_tokens": 11418,
+        "cache_write_tokens": 0,
+        "output_tokens": 80,
+        "reasoning_tokens": 26
+      },
+      {
+        "response_id": "resp_069955eb1bc53f21006b0a1035d07487d195bd9bf6bcc277f7",
+        "timestamp": "2026-11-27T23:20:23+00:00",
+        "input_tokens": 11753,
+        "cached_input_tokens": 11418,
+        "cache_write_tokens": 209,
+        "output_tokens": 136,
+        "reasoning_tokens": 32
+      }
+    ]
+  },
+  {
+    "run_id": "0ed98f1babbb",
+    "timestamp": "2026-11-27T23:20:23+00:00",
+    "document": "p06_qtextile_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34824,
+    "cached_input_tokens": 34190,
+    "cache_write_tokens": 256,
+    "uncached_input_tokens": 378,
+    "output_tokens": 332,
+    "reasoning_tokens": 113,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.0003419,
+      "cache_write": 3.2e-05,
+      "output": 0.000166
+    },
+    "total_cost_usd": 0.0005777,
+    "per_request": [
+      {
+        "response_id": "resp_03714dbfefe64318006b0a103792d887d18154663fc55cd719",
+        "timestamp": "2026-11-27T23:20:24+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_03714dbfefe64318006b0a1038fa9487d1b81596d3a57f428c",
+        "timestamp": "2026-11-27T23:20:26+00:00",
+        "input_tokens": 11588,
+        "cached_input_tokens": 11462,
+        "cache_write_tokens": 0,
+        "output_tokens": 103,
+        "reasoning_tokens": 47
+      },
+      {
+        "response_id": "resp_03714dbfefe64318006b0a103abec487d1a2b393af2a1a57d4",
+        "timestamp": "2026-11-27T23:20:28+00:00",
+        "input_tokens": 11844,
+        "cached_input_tokens": 11462,
+        "cache_write_tokens": 256,
+        "output_tokens": 201,
+        "reasoning_tokens": 66
+      }
+    ]
+  },
+  {
+    "run_id": "631302ee8eca",
+    "timestamp": "2026-11-27T23:20:28+00:00",
+    "document": "p07_longwharf_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34758,
+    "cached_input_tokens": 34140,
+    "cache_write_tokens": 240,
+    "uncached_input_tokens": 378,
+    "output_tokens": 315,
+    "reasoning_tokens": 106,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.0003414,
+      "cache_write": 3e-05,
+      "output": 0.0001575
+    },
+    "total_cost_usd": 0.0005667,
+    "per_request": [
+      {
+        "response_id": "resp_01d80ecbe217f04e006b0a103cf99487d1aca2f0c473867cd3",
+        "timestamp": "2026-11-27T23:20:30+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_01d80ecbe217f04e006b0a103e62b887d197afc6f243950643",
+        "timestamp": "2026-11-27T23:20:32+00:00",
+        "input_tokens": 11563,
+        "cached_input_tokens": 11437,
+        "cache_write_tokens": 0,
+        "output_tokens": 116,
+        "reasoning_tokens": 62
+      },
+      {
+        "response_id": "resp_01d80ecbe217f04e006b0a1040235887d19eb89df30fd9d4fd",
+        "timestamp": "2026-11-27T23:20:33+00:00",
+        "input_tokens": 11803,
+        "cached_input_tokens": 11437,
+        "cache_write_tokens": 240,
+        "output_tokens": 171,
+        "reasoning_tokens": 44
+      }
+    ]
+  },
+  {
+    "run_id": "d14bbc2ecb53",
+    "timestamp": "2026-11-27T23:20:33+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34714,
+    "cached_input_tokens": 34336,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 378,
+    "output_tokens": 192,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034336,
+      "cache_write": 0.0,
+      "output": 9.6e-05
+    },
+    "total_cost_usd": 0.00047716,
+    "per_request": [
+      {
+        "response_id": "resp_028e4cf6701c436b006b0a1041f83487d19d998479f78f9f38",
+        "timestamp": "2026-11-27T23:20:34+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_028e4cf6701c436b006b0a1042e77087d1b50a480f0cae3cd7",
+        "timestamp": "2026-11-27T23:20:36+00:00",
+        "input_tokens": 11574,
+        "cached_input_tokens": 11448,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_028e4cf6701c436b006b0a104428b887d19c625d80c57a8dbc",
+        "timestamp": "2026-11-27T23:20:37+00:00",
+        "input_tokens": 11747,
+        "cached_input_tokens": 11621,
+        "cache_write_tokens": 0,
+        "output_tokens": 111,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "6c190bfaadb1",
+    "timestamp": "2026-11-27T23:20:37+00:00",
+    "document": "p09_westville_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 35212,
+    "cached_input_tokens": 34439,
+    "cache_write_tokens": 395,
+    "uncached_input_tokens": 378,
+    "output_tokens": 605,
+    "reasoning_tokens": 391,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034439,
+      "cache_write": 4.938e-05,
+      "output": 0.0003025
+    },
+    "total_cost_usd": 0.00073406,
+    "per_request": [
+      {
+        "response_id": "resp_090c0d2e54c53089006b0a1045d43c87d1b85b02f865dd32e8",
+        "timestamp": "2026-11-27T23:20:38+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_090c0d2e54c53089006b0a1046ff5087d1aa798dbd43dd77ed",
+        "timestamp": "2026-11-27T23:20:41+00:00",
+        "input_tokens": 11712,
+        "cached_input_tokens": 11586,
+        "cache_write_tokens": 0,
+        "output_tokens": 273,
+        "reasoning_tokens": 219
+      },
+      {
+        "response_id": "resp_090c0d2e54c53089006b0a1049ec4887d1b5ed8716f56d2c5d",
+        "timestamp": "2026-11-27T23:20:44+00:00",
+        "input_tokens": 12107,
+        "cached_input_tokens": 11586,
+        "cache_write_tokens": 395,
+        "output_tokens": 303,
+        "reasoning_tokens": 172
+      }
+    ]
+  },
+  {
+    "run_id": "d54f7244edf6",
+    "timestamp": "2026-11-27T23:20:44+00:00",
+    "document": "p10_eastrock_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34753,
+    "cached_input_tokens": 34375,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 378,
+    "output_tokens": 247,
+    "reasoning_tokens": 38,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034375,
+      "cache_write": 0.0,
+      "output": 0.0001235
+    },
+    "total_cost_usd": 0.00050505,
+    "per_request": [
+      {
+        "response_id": "resp_0189016ee705f68f006b0a104cb15087d1ba489a0aaa06e374",
+        "timestamp": "2026-11-27T23:20:45+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0189016ee705f68f006b0a104da8f487d1a197103583faf931",
+        "timestamp": "2026-11-27T23:20:46+00:00",
+        "input_tokens": 11593,
+        "cached_input_tokens": 11467,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0189016ee705f68f006b0a104ece2887d1ba069f97c580a49f",
+        "timestamp": "2026-11-27T23:20:48+00:00",
+        "input_tokens": 11767,
+        "cached_input_tokens": 11641,
+        "cache_write_tokens": 0,
+        "output_tokens": 166,
+        "reasoning_tokens": 38
+      }
+    ]
+  },
+  {
+    "run_id": "df2dc4f63740",
+    "timestamp": "2026-11-27T23:20:48+00:00",
+    "document": "p11_yorkst_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34645,
+    "cached_input_tokens": 34267,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 378,
+    "output_tokens": 223,
+    "reasoning_tokens": 29,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034267,
+      "cache_write": 0.0,
+      "output": 0.0001115
+    },
+    "total_cost_usd": 0.00049197,
+    "per_request": [
+      {
+        "response_id": "resp_05ead1d794cde11a006b0a1050739087d1ac62f9e997037c98",
+        "timestamp": "2026-11-27T23:20:49+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_05ead1d794cde11a006b0a1051916c87d1a7e2ac65103d3709",
+        "timestamp": "2026-11-27T23:20:50+00:00",
+        "input_tokens": 11536,
+        "cached_input_tokens": 11410,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_05ead1d794cde11a006b0a1052c78087d197c66d6b211ed6c7",
+        "timestamp": "2026-11-27T23:20:52+00:00",
+        "input_tokens": 11717,
+        "cached_input_tokens": 11591,
+        "cache_write_tokens": 0,
+        "output_tokens": 143,
+        "reasoning_tokens": 29
+      }
+    ]
+  },
+  {
+    "run_id": "7004bf87fef1",
+    "timestamp": "2026-11-27T23:20:52+00:00",
+    "document": "p12_bluehen_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34747,
+    "cached_input_tokens": 34135,
+    "cache_write_tokens": 234,
+    "uncached_input_tokens": 378,
+    "output_tokens": 266,
+    "reasoning_tokens": 58,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034135,
+      "cache_write": 2.925e-05,
+      "output": 0.000133
+    },
+    "total_cost_usd": 0.0005414,
+    "per_request": [
+      {
+        "response_id": "resp_0da815593323982f006b0a1054a63887d1beb8ef848e2d6298",
+        "timestamp": "2026-11-27T23:20:53+00:00",
+        "input_tokens": 11391,
+        "cached_input_tokens": 11265,
+        "cache_write_tokens": 0,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0da815593323982f006b0a10561d8487d1a62a846945aa729c",
+        "timestamp": "2026-11-27T23:20:56+00:00",
+        "input_tokens": 11561,
+        "cached_input_tokens": 11435,
+        "cache_write_tokens": 0,
+        "output_tokens": 111,
+        "reasoning_tokens": 58
+      },
+      {
+        "response_id": "resp_0da815593323982f006b0a1059046487d18fd7e131057988e8",
+        "timestamp": "2026-11-27T23:20:58+00:00",
+        "input_tokens": 11795,
+        "cached_input_tokens": 11435,
+        "cache_write_tokens": 234,
+        "output_tokens": 128,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "ae5273488c7a",
+    "timestamp": "2026-11-27T23:20:58+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34698,
+    "cached_input_tokens": 33974,
+    "cache_write_tokens": 346,
+    "uncached_input_tokens": 378,
+    "output_tokens": 192,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033974,
+      "cache_write": 4.325e-05,
+      "output": 9.6e-05
+    },
+    "total_cost_usd": 0.00051679,
+    "per_request": [
+      {
+        "response_id": "resp_097ae48b0f806f1e006b0a105b180087d1b521fb1e3314183a",
+        "timestamp": "2026-11-27T23:20:59+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_097ae48b0f806f1e006b0a105c0a3c87d18485832dee22a1a7",
+        "timestamp": "2026-11-27T23:21:01+00:00",
+        "input_tokens": 11566,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 173,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_097ae48b0f806f1e006b0a105d41f087d19560229efd01b1d9",
+        "timestamp": "2026-11-27T23:21:02+00:00",
+        "input_tokens": 11739,
+        "cached_input_tokens": 11440,
+        "cache_write_tokens": 173,
+        "output_tokens": 111,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "37cd9f845256",
+    "timestamp": "2026-11-27T23:21:02+00:00",
+    "document": "p01_bluehen_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34682,
+    "cached_input_tokens": 33963,
+    "cache_write_tokens": 341,
+    "uncached_input_tokens": 378,
+    "output_tokens": 184,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033963,
+      "cache_write": 4.262e-05,
+      "output": 9.2e-05
+    },
+    "total_cost_usd": 0.00051205,
+    "per_request": [
+      {
+        "response_id": "resp_019327e8a440cda1006b0a105eaf5887d192763f81543eac2e",
+        "timestamp": "2026-11-27T23:21:03+00:00",
+        "input_tokens": 11391,
+        "cached_input_tokens": 11265,
+        "cache_write_tokens": 0,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_019327e8a440cda1006b0a105f871487d1aed9422d9e56b012",
+        "timestamp": "2026-11-27T23:21:04+00:00",
+        "input_tokens": 11559,
+        "cached_input_tokens": 11265,
+        "cache_write_tokens": 168,
+        "output_tokens": 50,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_019327e8a440cda1006b0a106087c487d1876851bf250cfc46",
+        "timestamp": "2026-11-27T23:21:05+00:00",
+        "input_tokens": 11732,
+        "cached_input_tokens": 11433,
+        "cache_write_tokens": 173,
+        "output_tokens": 107,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "29b78f8613b3",
+    "timestamp": "2026-11-27T23:21:05+00:00",
+    "document": "p02_elmcity_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34648,
+    "cached_input_tokens": 33944,
+    "cache_write_tokens": 326,
+    "uncached_input_tokens": 378,
+    "output_tokens": 187,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033944,
+      "cache_write": 4.075e-05,
+      "output": 9.35e-05
+    },
+    "total_cost_usd": 0.00051149,
+    "per_request": [
+      {
+        "response_id": "resp_04f6b9f35772a9ed006b0a1062141887d19870e8bad8de45e4",
+        "timestamp": "2026-11-27T23:21:06+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_04f6b9f35772a9ed006b0a1062fe1087d18a0be93a2f8f2d30",
+        "timestamp": "2026-11-27T23:21:08+00:00",
+        "input_tokens": 11538,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 146,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_04f6b9f35772a9ed006b0a106445c487d193bd29712e8418ce",
+        "timestamp": "2026-11-27T23:21:10+00:00",
+        "input_tokens": 11718,
+        "cached_input_tokens": 11412,
+        "cache_write_tokens": 180,
+        "output_tokens": 107,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "1ad7599fe11c",
+    "timestamp": "2026-11-27T23:21:10+00:00",
+    "document": "p03_ivyprint_catalog.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34715,
+    "cached_input_tokens": 33941,
+    "cache_write_tokens": 396,
+    "uncached_input_tokens": 378,
+    "output_tokens": 231,
+    "reasoning_tokens": 50,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033941,
+      "cache_write": 4.95e-05,
+      "output": 0.0001155
+    },
+    "total_cost_usd": 0.00054221,
+    "per_request": [
+      {
+        "response_id": "resp_081fdc7d357f0f41006b0a10663e2c87d1a8cd1f603cd79859",
+        "timestamp": "2026-11-27T23:21:11+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_081fdc7d357f0f41006b0a1067457887d1bc48357d54915024",
+        "timestamp": "2026-11-27T23:21:12+00:00",
+        "input_tokens": 11535,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 143,
+        "output_tokens": 104,
+        "reasoning_tokens": 50
+      },
+      {
+        "response_id": "resp_081fdc7d357f0f41006b0a1068fe6087d1b6b3119c6a875a75",
+        "timestamp": "2026-11-27T23:21:14+00:00",
+        "input_tokens": 11788,
+        "cached_input_tokens": 11409,
+        "cache_write_tokens": 253,
+        "output_tokens": 99,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "d84f114ec242",
+    "timestamp": "2026-11-27T23:21:14+00:00",
+    "document": "p04_harborstitch_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34741,
+    "cached_input_tokens": 33967,
+    "cache_write_tokens": 396,
+    "uncached_input_tokens": 378,
+    "output_tokens": 313,
+    "reasoning_tokens": 97,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033967,
+      "cache_write": 4.95e-05,
+      "output": 0.0001565
+    },
+    "total_cost_usd": 0.00058347,
+    "per_request": [
+      {
+        "response_id": "resp_0f9e0dd121296113006b0a106ab0a087d1a8aebd75d2376add",
+        "timestamp": "2026-11-27T23:21:15+00:00",
+        "input_tokens": 11394,
+        "cached_input_tokens": 11268,
+        "cache_write_tokens": 0,
+        "output_tokens": 30,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0f9e0dd121296113006b0a106b8e3087d195a26ff938817f26",
+        "timestamp": "2026-11-27T23:21:17+00:00",
+        "input_tokens": 11557,
+        "cached_input_tokens": 11268,
+        "cache_write_tokens": 163,
+        "output_tokens": 108,
+        "reasoning_tokens": 53
+      },
+      {
+        "response_id": "resp_0f9e0dd121296113006b0a106d885487d18fe5f4249d217005",
+        "timestamp": "2026-11-27T23:21:19+00:00",
+        "input_tokens": 11790,
+        "cached_input_tokens": 11431,
+        "cache_write_tokens": 233,
+        "output_tokens": 175,
+        "reasoning_tokens": 44
+      }
+    ]
+  },
+  {
+    "run_id": "08a738c31755",
+    "timestamp": "2026-11-27T23:21:19+00:00",
+    "document": "p05_maplemills_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34696,
+    "cached_input_tokens": 34102,
+    "cache_write_tokens": 216,
+    "uncached_input_tokens": 378,
+    "output_tokens": 266,
+    "reasoning_tokens": 80,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034102,
+      "cache_write": 2.7e-05,
+      "output": 0.000133
+    },
+    "total_cost_usd": 0.00053882,
+    "per_request": [
+      {
+        "response_id": "resp_0243a83ca0987fe7006b0a106fc27487d1b8e6a320f794c1dd",
+        "timestamp": "2026-11-27T23:21:20+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0243a83ca0987fe7006b0a1070ee5887d187ef094e0d281376",
+        "timestamp": "2026-11-27T23:21:22+00:00",
+        "input_tokens": 11544,
+        "cached_input_tokens": 11418,
+        "cache_write_tokens": 0,
+        "output_tokens": 87,
+        "reasoning_tokens": 33
+      },
+      {
+        "response_id": "resp_0243a83ca0987fe7006b0a10725aac87d1b9de0ffa123aec5d",
+        "timestamp": "2026-11-27T23:21:24+00:00",
+        "input_tokens": 11760,
+        "cached_input_tokens": 11418,
+        "cache_write_tokens": 216,
+        "output_tokens": 151,
+        "reasoning_tokens": 47
+      }
+    ]
+  },
+  {
+    "run_id": "06240c2cea7c",
+    "timestamp": "2026-11-27T23:21:24+00:00",
+    "document": "p06_qtextile_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34667,
+    "cached_input_tokens": 33940,
+    "cache_write_tokens": 349,
+    "uncached_input_tokens": 378,
+    "output_tokens": 221,
+    "reasoning_tokens": 24,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.0003394,
+      "cache_write": 4.363e-05,
+      "output": 0.0001105
+    },
+    "total_cost_usd": 0.00053133,
+    "per_request": [
+      {
+        "response_id": "resp_024e16cc7e5f7e13006b0a10744a3487d190b170a2402e9a4c",
+        "timestamp": "2026-11-27T23:21:25+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_024e16cc7e5f7e13006b0a1075309c87d1a3c84f7b3ea76209",
+        "timestamp": "2026-11-27T23:21:26+00:00",
+        "input_tokens": 11534,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 142,
+        "output_tokens": 54,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_024e16cc7e5f7e13006b0a1076553087d1a5f773ea326acbdb",
+        "timestamp": "2026-11-27T23:21:27+00:00",
+        "input_tokens": 11741,
+        "cached_input_tokens": 11408,
+        "cache_write_tokens": 207,
+        "output_tokens": 139,
+        "reasoning_tokens": 24
+      }
+    ]
+  },
+  {
+    "run_id": "8342b4855086",
+    "timestamp": "2026-11-27T23:21:27+00:00",
+    "document": "p07_longwharf_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34648,
+    "cached_input_tokens": 33943,
+    "cache_write_tokens": 327,
+    "uncached_input_tokens": 378,
+    "output_tokens": 182,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033943,
+      "cache_write": 4.087e-05,
+      "output": 9.1e-05
+    },
+    "total_cost_usd": 0.00050911,
+    "per_request": [
+      {
+        "response_id": "resp_033a340bf9fa6c5a006b0a10782f4087d191b8a38e637a67e8",
+        "timestamp": "2026-11-27T23:21:29+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_033a340bf9fa6c5a006b0a10791e7087d193d384d182015f1f",
+        "timestamp": "2026-11-27T23:21:30+00:00",
+        "input_tokens": 11537,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 145,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_033a340bf9fa6c5a006b0a107a66ec87d1a2ce1925c89cae46",
+        "timestamp": "2026-11-27T23:21:31+00:00",
+        "input_tokens": 11719,
+        "cached_input_tokens": 11411,
+        "cache_write_tokens": 182,
+        "output_tokens": 102,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "0018f444dce6",
+    "timestamp": "2026-11-27T23:21:31+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34698,
+    "cached_input_tokens": 34320,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 378,
+    "output_tokens": 206,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.0003432,
+      "cache_write": 0.0,
+      "output": 0.000103
+    },
+    "total_cost_usd": 0.000484,
+    "per_request": [
+      {
+        "response_id": "resp_0bcf0951a60942a5006b0a107bf66c87d19f05e1a4e7f1ea00",
+        "timestamp": "2026-11-27T23:21:32+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0bcf0951a60942a5006b0a107cc34087d1903efd2f0da9329a",
+        "timestamp": "2026-11-27T23:21:33+00:00",
+        "input_tokens": 11566,
+        "cached_input_tokens": 11440,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0bcf0951a60942a5006b0a107dd73087d1a6d968b9fa3f9338",
+        "timestamp": "2026-11-27T23:21:35+00:00",
+        "input_tokens": 11739,
+        "cached_input_tokens": 11613,
+        "cache_write_tokens": 0,
+        "output_tokens": 125,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "ec5242e5260c",
+    "timestamp": "2026-11-27T23:21:35+00:00",
+    "document": "p09_westville_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34697,
+    "cached_input_tokens": 33970,
+    "cache_write_tokens": 349,
+    "uncached_input_tokens": 378,
+    "output_tokens": 196,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.0003397,
+      "cache_write": 4.363e-05,
+      "output": 9.8e-05
+    },
+    "total_cost_usd": 0.00051912,
+    "per_request": [
+      {
+        "response_id": "resp_0d0409406dd1a565006b0a107f77a487d1923dc29a29cfb8c7",
+        "timestamp": "2026-11-27T23:21:36+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d0409406dd1a565006b0a108058d487d1a0a235639a66cc33",
+        "timestamp": "2026-11-27T23:21:37+00:00",
+        "input_tokens": 11562,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 169,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d0409406dd1a565006b0a1081981887d1aa531504515728b9",
+        "timestamp": "2026-11-27T23:21:38+00:00",
+        "input_tokens": 11742,
+        "cached_input_tokens": 11436,
+        "cache_write_tokens": 180,
+        "output_tokens": 115,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "60426b6fe175",
+    "timestamp": "2026-11-27T23:21:38+00:00",
+    "document": "p10_eastrock_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34737,
+    "cached_input_tokens": 33993,
+    "cache_write_tokens": 366,
+    "uncached_input_tokens": 378,
+    "output_tokens": 212,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033993,
+      "cache_write": 4.575e-05,
+      "output": 0.000106
+    },
+    "total_cost_usd": 0.00052948,
+    "per_request": [
+      {
+        "response_id": "resp_013c96f2bb9762ca006b0a10831f7887d1abc6726d3c2d2b89",
+        "timestamp": "2026-11-27T23:21:39+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_013c96f2bb9762ca006b0a1084134c87d1ae7f0dac0fa50d7d",
+        "timestamp": "2026-11-27T23:21:41+00:00",
+        "input_tokens": 11585,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 192,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_013c96f2bb9762ca006b0a1085638087d1a675c236f095b982",
+        "timestamp": "2026-11-27T23:21:42+00:00",
+        "input_tokens": 11759,
+        "cached_input_tokens": 11459,
+        "cache_write_tokens": 174,
+        "output_tokens": 131,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "b340a7d20339",
+    "timestamp": "2026-11-27T23:21:42+00:00",
+    "document": "p11_yorkst_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34671,
+    "cached_input_tokens": 33935,
+    "cache_write_tokens": 358,
+    "uncached_input_tokens": 378,
+    "output_tokens": 257,
+    "reasoning_tokens": 67,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033935,
+      "cache_write": 4.475e-05,
+      "output": 0.0001285
+    },
+    "total_cost_usd": 0.0005504,
+    "per_request": [
+      {
+        "response_id": "resp_02e153242fae4c47006b0a108720a087d1948c24d0d2d1255b",
+        "timestamp": "2026-11-27T23:21:43+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_02e153242fae4c47006b0a1088393887d184f513658bb5efa9",
+        "timestamp": "2026-11-27T23:21:45+00:00",
+        "input_tokens": 11529,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 137,
+        "output_tokens": 92,
+        "reasoning_tokens": 38
+      },
+      {
+        "response_id": "resp_02e153242fae4c47006b0a1089a56887d19e5ee4baee61cdbf",
+        "timestamp": "2026-11-27T23:21:47+00:00",
+        "input_tokens": 11750,
+        "cached_input_tokens": 11403,
+        "cache_write_tokens": 221,
+        "output_tokens": 137,
+        "reasoning_tokens": 29
+      }
+    ]
+  },
+  {
+    "run_id": "155932be2f4a",
+    "timestamp": "2026-11-27T23:21:47+00:00",
+    "document": "p12_bluehen_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "code_only",
+    "model_requests": 3,
+    "input_tokens": 34653,
+    "cached_input_tokens": 33929,
+    "cache_write_tokens": 346,
+    "uncached_input_tokens": 378,
+    "output_tokens": 228,
+    "reasoning_tokens": 31,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033929,
+      "cache_write": 4.325e-05,
+      "output": 0.000114
+    },
+    "total_cost_usd": 0.00053434,
+    "per_request": [
+      {
+        "response_id": "resp_0d120def5ba36652006b0a108b834487d19c0225538c07df48",
+        "timestamp": "2026-11-27T23:21:48+00:00",
+        "input_tokens": 11391,
+        "cached_input_tokens": 11265,
+        "cache_write_tokens": 0,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d120def5ba36652006b0a108c77ac87d1a9ff8803a1d62c33",
+        "timestamp": "2026-11-27T23:21:49+00:00",
+        "input_tokens": 11525,
+        "cached_input_tokens": 11265,
+        "cache_write_tokens": 134,
+        "output_tokens": 84,
+        "reasoning_tokens": 31
+      },
+      {
+        "response_id": "resp_0d120def5ba36652006b0a108dec9c87d1b65dc691f9e17810",
+        "timestamp": "2026-11-27T23:21:51+00:00",
+        "input_tokens": 11737,
+        "cached_input_tokens": 11399,
+        "cache_write_tokens": 212,
+        "output_tokens": 117,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "65a557f67a1c",
+    "timestamp": "2026-11-27T23:21:51+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11183,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 11057,
+    "uncached_input_tokens": 126,
+    "output_tokens": 202,
+    "reasoning_tokens": 52,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.0,
+      "cache_write": 0.00138213,
+      "output": 0.000101
+    },
+    "total_cost_usd": 0.00149573,
+    "per_request": [
+      {
+        "response_id": "resp_0da07eeee851fb0c006b0a108fabc487d189b8dee80db45c40",
+        "timestamp": "2026-11-27T23:21:53+00:00",
+        "input_tokens": 11183,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 11057,
+        "output_tokens": 202,
+        "reasoning_tokens": 52
+      }
+    ]
+  },
+  {
+    "run_id": "9bc33acf8211",
+    "timestamp": "2026-11-27T23:21:53+00:00",
+    "document": "p01_bluehen_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11185,
+    "cached_input_tokens": 10915,
+    "cache_write_tokens": 144,
+    "uncached_input_tokens": 126,
+    "output_tokens": 138,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00010915,
+      "cache_write": 1.8e-05,
+      "output": 6.9e-05
+    },
+    "total_cost_usd": 0.00020875,
+    "per_request": [
+      {
+        "response_id": "resp_0c805a13fba533da006b0a1091b55c87d189e02ab14dcc6a71",
+        "timestamp": "2026-11-27T23:21:55+00:00",
+        "input_tokens": 11185,
+        "cached_input_tokens": 10915,
+        "cache_write_tokens": 144,
+        "output_tokens": 138,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "60b4cb50d29c",
+    "timestamp": "2026-11-27T23:21:55+00:00",
+    "document": "p02_elmcity_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11186,
+    "cached_input_tokens": 10915,
+    "cache_write_tokens": 145,
+    "uncached_input_tokens": 126,
+    "output_tokens": 388,
+    "reasoning_tokens": 186,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00010915,
+      "cache_write": 1.813e-05,
+      "output": 0.000194
+    },
+    "total_cost_usd": 0.00033388,
+    "per_request": [
+      {
+        "response_id": "resp_09528acd231b92f7006b0a109331e087d1860a53ecf413e972",
+        "timestamp": "2026-11-27T23:21:58+00:00",
+        "input_tokens": 11186,
+        "cached_input_tokens": 10915,
+        "cache_write_tokens": 145,
+        "output_tokens": 388,
+        "reasoning_tokens": 186
+      }
+    ]
+  },
+  {
+    "run_id": "b80baac0b6e1",
+    "timestamp": "2026-11-27T23:21:58+00:00",
+    "document": "p03_ivyprint_catalog.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11184,
+    "cached_input_tokens": 10915,
+    "cache_write_tokens": 143,
+    "uncached_input_tokens": 126,
+    "output_tokens": 320,
+    "reasoning_tokens": 176,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00010915,
+      "cache_write": 1.788e-05,
+      "output": 0.00016
+    },
+    "total_cost_usd": 0.00029963,
+    "per_request": [
+      {
+        "response_id": "resp_0627bc5d68e5200a006b0a1096758487d19c26a610f488573a",
+        "timestamp": "2026-11-27T23:22:00+00:00",
+        "input_tokens": 11184,
+        "cached_input_tokens": 10915,
+        "cache_write_tokens": 143,
+        "output_tokens": 320,
+        "reasoning_tokens": 176
+      }
+    ]
+  },
+  {
+    "run_id": "78db546be81e",
+    "timestamp": "2026-11-27T23:22:00+00:00",
+    "document": "p04_harborstitch_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11172,
+    "cached_input_tokens": 10915,
+    "cache_write_tokens": 131,
+    "uncached_input_tokens": 126,
+    "output_tokens": 190,
+    "reasoning_tokens": 48,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00010915,
+      "cache_write": 1.638e-05,
+      "output": 9.5e-05
+    },
+    "total_cost_usd": 0.00023313,
+    "per_request": [
+      {
+        "response_id": "resp_0eab76f238d97bb2006b0a10991df087d18ead05af81036782",
+        "timestamp": "2026-11-27T23:22:02+00:00",
+        "input_tokens": 11172,
+        "cached_input_tokens": 10915,
+        "cache_write_tokens": 131,
+        "output_tokens": 190,
+        "reasoning_tokens": 48
+      }
+    ]
+  },
+  {
+    "run_id": "0d4d63ed4def",
+    "timestamp": "2026-11-27T23:22:02+00:00",
+    "document": "p05_maplemills_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11156,
+    "cached_input_tokens": 10915,
+    "cache_write_tokens": 115,
+    "uncached_input_tokens": 126,
+    "output_tokens": 184,
+    "reasoning_tokens": 41,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00010915,
+      "cache_write": 1.438e-05,
+      "output": 9.2e-05
+    },
+    "total_cost_usd": 0.00022813,
+    "per_request": [
+      {
+        "response_id": "resp_02820364eaa9db02006b0a109af3f087d199e3f3c092c62b94",
+        "timestamp": "2026-11-27T23:22:04+00:00",
+        "input_tokens": 11156,
+        "cached_input_tokens": 10915,
+        "cache_write_tokens": 115,
+        "output_tokens": 184,
+        "reasoning_tokens": 41
+      }
+    ]
+  },
+  {
+    "run_id": "ce5d94f924c4",
+    "timestamp": "2026-11-27T23:22:04+00:00",
+    "document": "p06_qtextile_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11200,
+    "cached_input_tokens": 10915,
+    "cache_write_tokens": 159,
+    "uncached_input_tokens": 126,
+    "output_tokens": 236,
+    "reasoning_tokens": 56,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00010915,
+      "cache_write": 1.987e-05,
+      "output": 0.000118
+    },
+    "total_cost_usd": 0.00025962,
+    "per_request": [
+      {
+        "response_id": "resp_0698210d2132110f006b0a109cfee487d1baaca9f97bf2ad71",
+        "timestamp": "2026-11-27T23:22:07+00:00",
+        "input_tokens": 11200,
+        "cached_input_tokens": 10915,
+        "cache_write_tokens": 159,
+        "output_tokens": 236,
+        "reasoning_tokens": 56
+      }
+    ]
+  },
+  {
+    "run_id": "5c6203720136",
+    "timestamp": "2026-11-27T23:22:07+00:00",
+    "document": "p07_longwharf_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11175,
+    "cached_input_tokens": 10915,
+    "cache_write_tokens": 134,
+    "uncached_input_tokens": 126,
+    "output_tokens": 287,
+    "reasoning_tokens": 110,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00010915,
+      "cache_write": 1.675e-05,
+      "output": 0.0001435
+    },
+    "total_cost_usd": 0.000282,
+    "per_request": [
+      {
+        "response_id": "resp_0af13a131cece982006b0a109f3ed487d1aa170153c6a450cc",
+        "timestamp": "2026-11-27T23:22:10+00:00",
+        "input_tokens": 11175,
+        "cached_input_tokens": 10915,
+        "cache_write_tokens": 134,
+        "output_tokens": 287,
+        "reasoning_tokens": 110
+      }
+    ]
+  },
+  {
+    "run_id": "1e40ee939226",
+    "timestamp": "2026-11-27T23:22:10+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11183,
+    "cached_input_tokens": 11057,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 147,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011057,
+      "cache_write": 0.0,
+      "output": 7.35e-05
+    },
+    "total_cost_usd": 0.00019667,
+    "per_request": [
+      {
+        "response_id": "resp_096c837ed6185b4a006b0a10a2795087d1af92857d2a820c8a",
+        "timestamp": "2026-11-27T23:22:11+00:00",
+        "input_tokens": 11183,
+        "cached_input_tokens": 11057,
+        "cache_write_tokens": 0,
+        "output_tokens": 147,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "666e1b4968da",
+    "timestamp": "2026-11-27T23:22:11+00:00",
+    "document": "p09_westville_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11321,
+    "cached_input_tokens": 10915,
+    "cache_write_tokens": 280,
+    "uncached_input_tokens": 126,
+    "output_tokens": 433,
+    "reasoning_tokens": 225,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00010915,
+      "cache_write": 3.5e-05,
+      "output": 0.0002165
+    },
+    "total_cost_usd": 0.00037325,
+    "per_request": [
+      {
+        "response_id": "resp_08e50ae181fd2e5f006b0a10a3f0a487d1b8f6992644040b01",
+        "timestamp": "2026-11-27T23:22:15+00:00",
+        "input_tokens": 11321,
+        "cached_input_tokens": 10915,
+        "cache_write_tokens": 280,
+        "output_tokens": 433,
+        "reasoning_tokens": 225
+      }
+    ]
+  },
+  {
+    "run_id": "360a3d07c74e",
+    "timestamp": "2026-11-27T23:22:15+00:00",
+    "document": "p10_eastrock_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11202,
+    "cached_input_tokens": 10915,
+    "cache_write_tokens": 161,
+    "uncached_input_tokens": 126,
+    "output_tokens": 342,
+    "reasoning_tokens": 168,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00010915,
+      "cache_write": 2.013e-05,
+      "output": 0.000171
+    },
+    "total_cost_usd": 0.00031288,
+    "per_request": [
+      {
+        "response_id": "resp_051612a7020604ee006b0a10a75e0487d1a4b4d690cae39498",
+        "timestamp": "2026-11-27T23:22:18+00:00",
+        "input_tokens": 11202,
+        "cached_input_tokens": 10915,
+        "cache_write_tokens": 161,
+        "output_tokens": 342,
+        "reasoning_tokens": 168
+      }
+    ]
+  },
+  {
+    "run_id": "4780f304459c",
+    "timestamp": "2026-11-27T23:22:18+00:00",
+    "document": "p11_yorkst_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11148,
+    "cached_input_tokens": 10915,
+    "cache_write_tokens": 107,
+    "uncached_input_tokens": 126,
+    "output_tokens": 132,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00010915,
+      "cache_write": 1.337e-05,
+      "output": 6.6e-05
+    },
+    "total_cost_usd": 0.00020113,
+    "per_request": [
+      {
+        "response_id": "resp_0f146cc8ccf3fb2c006b0a10aa391087d1ab240b6774e2bc01",
+        "timestamp": "2026-11-27T23:22:19+00:00",
+        "input_tokens": 11148,
+        "cached_input_tokens": 10915,
+        "cache_write_tokens": 107,
+        "output_tokens": 132,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "15e4a4012aef",
+    "timestamp": "2026-11-27T23:22:19+00:00",
+    "document": "p12_bluehen_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "design_only",
+    "model_requests": 1,
+    "input_tokens": 11175,
+    "cached_input_tokens": 10915,
+    "cache_write_tokens": 134,
+    "uncached_input_tokens": 126,
+    "output_tokens": 321,
+    "reasoning_tokens": 101,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00010915,
+      "cache_write": 1.675e-05,
+      "output": 0.0001605
+    },
+    "total_cost_usd": 0.000299,
+    "per_request": [
+      {
+        "response_id": "resp_0e0e125381aa6651006b0a10ababa487d1880b95510894a300",
+        "timestamp": "2026-11-27T23:22:23+00:00",
+        "input_tokens": 11175,
+        "cached_input_tokens": 10915,
+        "cache_write_tokens": 134,
+        "output_tokens": 321,
+        "reasoning_tokens": 101
+      }
+    ]
+  },
+  {
+    "run_id": "cc432cc3cf45",
+    "timestamp": "2026-11-27T23:22:23+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36226,
+    "cached_input_tokens": 23723,
+    "cache_write_tokens": 12125,
+    "uncached_input_tokens": 378,
+    "output_tokens": 192,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00023723,
+      "cache_write": 0.00151563,
+      "output": 9.6e-05
+    },
+    "total_cost_usd": 0.00188666,
+    "per_request": [
+      {
+        "response_id": "resp_0d4a231ba5d90a5b006b0a10af3d1887d1b9c77bc468b804a4",
+        "timestamp": "2026-11-27T23:22:23+00:00",
+        "input_tokens": 11897,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 11771,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d4a231ba5d90a5b006b0a10b00ca487d19a52937dfd7c5e5d",
+        "timestamp": "2026-11-27T23:22:24+00:00",
+        "input_tokens": 12078,
+        "cached_input_tokens": 11771,
+        "cache_write_tokens": 181,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d4a231ba5d90a5b006b0a10b10d9c87d19a818c1288c326a7",
+        "timestamp": "2026-11-27T23:22:26+00:00",
+        "input_tokens": 12251,
+        "cached_input_tokens": 11952,
+        "cache_write_tokens": 173,
+        "output_tokens": 111,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "e36b43e243c3",
+    "timestamp": "2026-11-27T23:22:26+00:00",
+    "document": "p01_bluehen_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36218,
+    "cached_input_tokens": 35465,
+    "cache_write_tokens": 375,
+    "uncached_input_tokens": 378,
+    "output_tokens": 184,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00035465,
+      "cache_write": 4.688e-05,
+      "output": 9.2e-05
+    },
+    "total_cost_usd": 0.00053133,
+    "per_request": [
+      {
+        "response_id": "resp_0ad16c3b194f0235006b0a10b2933087d1ab6cc9d556cd108f",
+        "timestamp": "2026-11-27T23:22:27+00:00",
+        "input_tokens": 11895,
+        "cached_input_tokens": 11747,
+        "cache_write_tokens": 22,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0ad16c3b194f0235006b0a10b3532887d19795e6e0da316789",
+        "timestamp": "2026-11-27T23:22:28+00:00",
+        "input_tokens": 12075,
+        "cached_input_tokens": 11769,
+        "cache_write_tokens": 180,
+        "output_tokens": 50,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0ad16c3b194f0235006b0a10b4454087d1a356f04a0d68b53b",
+        "timestamp": "2026-11-27T23:22:29+00:00",
+        "input_tokens": 12248,
+        "cached_input_tokens": 11949,
+        "cache_write_tokens": 173,
+        "output_tokens": 107,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "1feb2625c074",
+    "timestamp": "2026-11-27T23:22:29+00:00",
+    "document": "p02_elmcity_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36260,
+    "cached_input_tokens": 35469,
+    "cache_write_tokens": 413,
+    "uncached_input_tokens": 378,
+    "output_tokens": 330,
+    "reasoning_tokens": 102,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00035469,
+      "cache_write": 5.163e-05,
+      "output": 0.000165
+    },
+    "total_cost_usd": 0.00060912,
+    "per_request": [
+      {
+        "response_id": "resp_039855664c3c28cd006b0a10b59be887d18c15b3c02d7dd188",
+        "timestamp": "2026-11-27T23:22:30+00:00",
+        "input_tokens": 11896,
+        "cached_input_tokens": 11747,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_039855664c3c28cd006b0a10b6792887d1a131fa311e0fadd1",
+        "timestamp": "2026-11-27T23:22:31+00:00",
+        "input_tokens": 12078,
+        "cached_input_tokens": 11770,
+        "cache_write_tokens": 182,
+        "output_tokens": 80,
+        "reasoning_tokens": 26
+      },
+      {
+        "response_id": "resp_039855664c3c28cd006b0a10b7a4d487d197a94a20889bc95b",
+        "timestamp": "2026-11-27T23:22:34+00:00",
+        "input_tokens": 12286,
+        "cached_input_tokens": 11952,
+        "cache_write_tokens": 208,
+        "output_tokens": 222,
+        "reasoning_tokens": 76
+      }
+    ]
+  },
+  {
+    "run_id": "45d82fd3f7e5",
+    "timestamp": "2026-11-27T23:22:34+00:00",
+    "document": "p03_ivyprint_catalog.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36313,
+    "cached_input_tokens": 35467,
+    "cache_write_tokens": 468,
+    "uncached_input_tokens": 378,
+    "output_tokens": 332,
+    "reasoning_tokens": 99,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00035467,
+      "cache_write": 5.85e-05,
+      "output": 0.000166
+    },
+    "total_cost_usd": 0.00061697,
+    "per_request": [
+      {
+        "response_id": "resp_05c61e25263deda1006b0a10ba387887d1a565659f6cfdc486",
+        "timestamp": "2026-11-27T23:22:34+00:00",
+        "input_tokens": 11896,
+        "cached_input_tokens": 11747,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_05c61e25263deda1006b0a10baf6fc87d196dc0bff927c4c72",
+        "timestamp": "2026-11-27T23:22:36+00:00",
+        "input_tokens": 12076,
+        "cached_input_tokens": 11770,
+        "cache_write_tokens": 180,
+        "output_tokens": 116,
+        "reasoning_tokens": 62
+      },
+      {
+        "response_id": "resp_05c61e25263deda1006b0a10bc6a4087d19e2f4aa72c39c308",
+        "timestamp": "2026-11-27T23:22:38+00:00",
+        "input_tokens": 12341,
+        "cached_input_tokens": 11950,
+        "cache_write_tokens": 265,
+        "output_tokens": 188,
+        "reasoning_tokens": 37
+      }
+    ]
+  },
+  {
+    "run_id": "5353aec16e85",
+    "timestamp": "2026-11-27T23:22:38+00:00",
+    "document": "p04_harborstitch_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36244,
+    "cached_input_tokens": 35461,
+    "cache_write_tokens": 405,
+    "uncached_input_tokens": 378,
+    "output_tokens": 260,
+    "reasoning_tokens": 60,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00035461,
+      "cache_write": 5.062e-05,
+      "output": 0.00013
+    },
+    "total_cost_usd": 0.00057303,
+    "per_request": [
+      {
+        "response_id": "resp_0277bd9dc622158c006b0a10be7e2c87d1a9dff118ed7aea3e",
+        "timestamp": "2026-11-27T23:22:39+00:00",
+        "input_tokens": 11898,
+        "cached_input_tokens": 11747,
+        "cache_write_tokens": 25,
+        "output_tokens": 30,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0277bd9dc622158c006b0a10bf650487d184f32a72bf961257",
+        "timestamp": "2026-11-27T23:22:40+00:00",
+        "input_tokens": 12068,
+        "cached_input_tokens": 11772,
+        "cache_write_tokens": 170,
+        "output_tokens": 85,
+        "reasoning_tokens": 30
+      },
+      {
+        "response_id": "resp_0277bd9dc622158c006b0a10c0862887d1a228b28de4b11cb8",
+        "timestamp": "2026-11-27T23:22:42+00:00",
+        "input_tokens": 12278,
+        "cached_input_tokens": 11942,
+        "cache_write_tokens": 210,
+        "output_tokens": 145,
+        "reasoning_tokens": 30
+      }
+    ]
+  },
+  {
+    "run_id": "104636d1f8cf",
+    "timestamp": "2026-11-27T23:22:42+00:00",
+    "document": "p05_maplemills_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36173,
+    "cached_input_tokens": 35439,
+    "cache_write_tokens": 356,
+    "uncached_input_tokens": 378,
+    "output_tokens": 230,
+    "reasoning_tokens": 46,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00035439,
+      "cache_write": 4.45e-05,
+      "output": 0.000115
+    },
+    "total_cost_usd": 0.00055169,
+    "per_request": [
+      {
+        "response_id": "resp_08cdc2c68b03584c006b0a10c248d087d1ba078070f23b2fae",
+        "timestamp": "2026-11-27T23:22:43+00:00",
+        "input_tokens": 11896,
+        "cached_input_tokens": 11747,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_08cdc2c68b03584c006b0a10c324d487d184c491f435d0db1d",
+        "timestamp": "2026-11-27T23:22:44+00:00",
+        "input_tokens": 12048,
+        "cached_input_tokens": 11770,
+        "cache_write_tokens": 152,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_08cdc2c68b03584c006b0a10c4365487d1a40b513f8e0fa6e0",
+        "timestamp": "2026-11-27T23:22:45+00:00",
+        "input_tokens": 12229,
+        "cached_input_tokens": 11922,
+        "cache_write_tokens": 181,
+        "output_tokens": 150,
+        "reasoning_tokens": 46
+      }
+    ]
+  },
+  {
+    "run_id": "ab243b5cec6e",
+    "timestamp": "2026-11-27T23:22:45+00:00",
+    "document": "p06_qtextile_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36324,
+    "cached_input_tokens": 35483,
+    "cache_write_tokens": 463,
+    "uncached_input_tokens": 378,
+    "output_tokens": 317,
+    "reasoning_tokens": 96,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00035483,
+      "cache_write": 5.787e-05,
+      "output": 0.0001585
+    },
+    "total_cost_usd": 0.00060901,
+    "per_request": [
+      {
+        "response_id": "resp_0fda922283cbb415006b0a10c5cc8887d18d82e24df66842aa",
+        "timestamp": "2026-11-27T23:22:46+00:00",
+        "input_tokens": 11896,
+        "cached_input_tokens": 11747,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0fda922283cbb415006b0a10c6ee4887d19479a49d5ae72f39",
+        "timestamp": "2026-11-27T23:22:48+00:00",
+        "input_tokens": 12092,
+        "cached_input_tokens": 11770,
+        "cache_write_tokens": 196,
+        "output_tokens": 91,
+        "reasoning_tokens": 35
+      },
+      {
+        "response_id": "resp_0fda922283cbb415006b0a10c8290487d1a1f8a242859097c9",
+        "timestamp": "2026-11-27T23:22:49+00:00",
+        "input_tokens": 12336,
+        "cached_input_tokens": 11966,
+        "cache_write_tokens": 244,
+        "output_tokens": 198,
+        "reasoning_tokens": 61
+      }
+    ]
+  },
+  {
+    "run_id": "aa2631cad801",
+    "timestamp": "2026-11-27T23:22:49+00:00",
+    "document": "p07_longwharf_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36281,
+    "cached_input_tokens": 35458,
+    "cache_write_tokens": 445,
+    "uncached_input_tokens": 378,
+    "output_tokens": 318,
+    "reasoning_tokens": 101,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00035458,
+      "cache_write": 5.562e-05,
+      "output": 0.000159
+    },
+    "total_cost_usd": 0.000607,
+    "per_request": [
+      {
+        "response_id": "resp_00716263fce54d81006b0a10ca2a5887d1ab25dcc900952633",
+        "timestamp": "2026-11-27T23:22:50+00:00",
+        "input_tokens": 11896,
+        "cached_input_tokens": 11747,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_00716263fce54d81006b0a10cadec087d19b04db05f1b7d86e",
+        "timestamp": "2026-11-27T23:22:52+00:00",
+        "input_tokens": 12067,
+        "cached_input_tokens": 11770,
+        "cache_write_tokens": 171,
+        "output_tokens": 121,
+        "reasoning_tokens": 67
+      },
+      {
+        "response_id": "resp_00716263fce54d81006b0a10cc402c87d1bd6aedf53b3d7ec0",
+        "timestamp": "2026-11-27T23:22:53+00:00",
+        "input_tokens": 12318,
+        "cached_input_tokens": 11941,
+        "cache_write_tokens": 251,
+        "output_tokens": 169,
+        "reasoning_tokens": 34
+      }
+    ]
+  },
+  {
+    "run_id": "1402504d0a49",
+    "timestamp": "2026-11-27T23:22:53+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36257,
+    "cached_input_tokens": 35675,
+    "cache_write_tokens": 204,
+    "uncached_input_tokens": 378,
+    "output_tokens": 281,
+    "reasoning_tokens": 66,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00035675,
+      "cache_write": 2.55e-05,
+      "output": 0.0001405
+    },
+    "total_cost_usd": 0.00056055,
+    "per_request": [
+      {
+        "response_id": "resp_06d8f5858e9935cd006b0a10ce2f6087d1846c51ff268a7bd9",
+        "timestamp": "2026-11-27T23:22:54+00:00",
+        "input_tokens": 11897,
+        "cached_input_tokens": 11771,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_06d8f5858e9935cd006b0a10cefe9c87d1aa8ecc2449cafdaf",
+        "timestamp": "2026-11-27T23:22:56+00:00",
+        "input_tokens": 12078,
+        "cached_input_tokens": 11952,
+        "cache_write_tokens": 0,
+        "output_tokens": 83,
+        "reasoning_tokens": 29
+      },
+      {
+        "response_id": "resp_06d8f5858e9935cd006b0a10d048fc87d1a6e961b64e559ccf",
+        "timestamp": "2026-11-27T23:22:58+00:00",
+        "input_tokens": 12282,
+        "cached_input_tokens": 11952,
+        "cache_write_tokens": 204,
+        "output_tokens": 169,
+        "reasoning_tokens": 37
+      }
+    ]
+  },
+  {
+    "run_id": "b9fc4e40916b",
+    "timestamp": "2026-11-27T23:22:58+00:00",
+    "document": "p09_westville_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36601,
+    "cached_input_tokens": 35608,
+    "cache_write_tokens": 615,
+    "uncached_input_tokens": 378,
+    "output_tokens": 379,
+    "reasoning_tokens": 144,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00035608,
+      "cache_write": 7.687e-05,
+      "output": 0.0001895
+    },
+    "total_cost_usd": 0.00066025,
+    "per_request": [
+      {
+        "response_id": "resp_0716012232c7e04b006b0a10d27a6087d191ce8a86ff3ac943",
+        "timestamp": "2026-11-27T23:22:59+00:00",
+        "input_tokens": 11897,
+        "cached_input_tokens": 11747,
+        "cache_write_tokens": 24,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0716012232c7e04b006b0a10d3a91c87d1ba4f242b33b02a19",
+        "timestamp": "2026-11-27T23:23:01+00:00",
+        "input_tokens": 12216,
+        "cached_input_tokens": 11771,
+        "cache_write_tokens": 319,
+        "output_tokens": 144,
+        "reasoning_tokens": 90
+      },
+      {
+        "response_id": "resp_0716012232c7e04b006b0a10d5808487d1b6be8ffbe283dc98",
+        "timestamp": "2026-11-27T23:23:03+00:00",
+        "input_tokens": 12488,
+        "cached_input_tokens": 12090,
+        "cache_write_tokens": 272,
+        "output_tokens": 206,
+        "reasoning_tokens": 54
+      }
+    ]
+  },
+  {
+    "run_id": "8bacae96a83c",
+    "timestamp": "2026-11-27T23:23:03+00:00",
+    "document": "p10_eastrock_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36265,
+    "cached_input_tokens": 35489,
+    "cache_write_tokens": 398,
+    "uncached_input_tokens": 378,
+    "output_tokens": 362,
+    "reasoning_tokens": 147,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00035489,
+      "cache_write": 4.975e-05,
+      "output": 0.000181
+    },
+    "total_cost_usd": 0.00062344,
+    "per_request": [
+      {
+        "response_id": "resp_05d77e845fe07dbb006b0a10d7af9887d18a1c1244185ff35e",
+        "timestamp": "2026-11-27T23:23:04+00:00",
+        "input_tokens": 11897,
+        "cached_input_tokens": 11747,
+        "cache_write_tokens": 24,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_05d77e845fe07dbb006b0a10d89eec87d1870f057bba4d6470",
+        "timestamp": "2026-11-27T23:23:05+00:00",
+        "input_tokens": 12097,
+        "cached_input_tokens": 11771,
+        "cache_write_tokens": 200,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_05d77e845fe07dbb006b0a10da116487d1865b8cb8014a0da0",
+        "timestamp": "2026-11-27T23:23:08+00:00",
+        "input_tokens": 12271,
+        "cached_input_tokens": 11971,
+        "cache_write_tokens": 174,
+        "output_tokens": 281,
+        "reasoning_tokens": 147
+      }
+    ]
+  },
+  {
+    "run_id": "290b80ec6e8c",
+    "timestamp": "2026-11-27T23:23:08+00:00",
+    "document": "p11_yorkst_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36157,
+    "cached_input_tokens": 35431,
+    "cache_write_tokens": 348,
+    "uncached_input_tokens": 378,
+    "output_tokens": 186,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00035431,
+      "cache_write": 4.35e-05,
+      "output": 9.3e-05
+    },
+    "total_cost_usd": 0.00052861,
+    "per_request": [
+      {
+        "response_id": "resp_0654f9a82afff4f8006b0a10dca22487d189f15c5d976d0f4a",
+        "timestamp": "2026-11-27T23:23:09+00:00",
+        "input_tokens": 11896,
+        "cached_input_tokens": 11747,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0654f9a82afff4f8006b0a10dd717087d1b9cfaa6c7044c19f",
+        "timestamp": "2026-11-27T23:23:10+00:00",
+        "input_tokens": 12040,
+        "cached_input_tokens": 11770,
+        "cache_write_tokens": 144,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0654f9a82afff4f8006b0a10de699487d1a50263fb3924ea95",
+        "timestamp": "2026-11-27T23:23:11+00:00",
+        "input_tokens": 12221,
+        "cached_input_tokens": 11914,
+        "cache_write_tokens": 181,
+        "output_tokens": 106,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "ac2dafb5c9ca",
+    "timestamp": "2026-11-27T23:23:11+00:00",
+    "document": "p12_bluehen_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "prompt_only",
+    "model_requests": 3,
+    "input_tokens": 36285,
+    "cached_input_tokens": 35455,
+    "cache_write_tokens": 452,
+    "uncached_input_tokens": 378,
+    "output_tokens": 373,
+    "reasoning_tokens": 157,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00035455,
+      "cache_write": 5.65e-05,
+      "output": 0.0001865
+    },
+    "total_cost_usd": 0.00063535,
+    "per_request": [
+      {
+        "response_id": "resp_0175852e3967fc1a006b0a10dfd2ac87d18e3ff142a340f1e9",
+        "timestamp": "2026-11-27T23:23:12+00:00",
+        "input_tokens": 11895,
+        "cached_input_tokens": 11747,
+        "cache_write_tokens": 22,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0175852e3967fc1a006b0a10e0a3dc87d1a38bf20f74a950ce",
+        "timestamp": "2026-11-27T23:23:14+00:00",
+        "input_tokens": 12065,
+        "cached_input_tokens": 11769,
+        "cache_write_tokens": 170,
+        "output_tokens": 132,
+        "reasoning_tokens": 79
+      },
+      {
+        "response_id": "resp_0175852e3967fc1a006b0a10e256d087d1ba5e1abbe9ec1b69",
+        "timestamp": "2026-11-27T23:23:16+00:00",
+        "input_tokens": 12325,
+        "cached_input_tokens": 11939,
+        "cache_write_tokens": 260,
+        "output_tokens": 214,
+        "reasoning_tokens": 78
+      }
+    ]
+  },
+  {
+    "run_id": "249df0146020",
+    "timestamp": "2026-11-27T23:23:16+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11679,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 134,
+    "uncached_input_tokens": 126,
+    "output_tokens": 215,
+    "reasoning_tokens": 66,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.675e-05,
+      "output": 0.0001075
+    },
+    "total_cost_usd": 0.00025104,
+    "per_request": [
+      {
+        "response_id": "resp_0aae2725964d9f5e006b0a10e4e8d487d1b4d918d9587e94a4",
+        "timestamp": "2026-11-27T23:23:18+00:00",
+        "input_tokens": 11679,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 134,
+        "output_tokens": 215,
+        "reasoning_tokens": 66
+      }
+    ]
+  },
+  {
+    "run_id": "b27b503fe346",
+    "timestamp": "2026-11-27T23:23:18+00:00",
+    "document": "p01_bluehen_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11677,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 132,
+    "uncached_input_tokens": 126,
+    "output_tokens": 165,
+    "reasoning_tokens": 34,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.65e-05,
+      "output": 8.25e-05
+    },
+    "total_cost_usd": 0.00022579,
+    "per_request": [
+      {
+        "response_id": "resp_01f5bda7406e66ac006b0a10e705ec87d1ae658c9867d80110",
+        "timestamp": "2026-11-27T23:23:20+00:00",
+        "input_tokens": 11677,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 132,
+        "output_tokens": 165,
+        "reasoning_tokens": 34
+      }
+    ]
+  },
+  {
+    "run_id": "3d029cfab6bc",
+    "timestamp": "2026-11-27T23:23:20+00:00",
+    "document": "p02_elmcity_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11654,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 109,
+    "uncached_input_tokens": 126,
+    "output_tokens": 114,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.363e-05,
+      "output": 5.7e-05
+    },
+    "total_cost_usd": 0.00019742,
+    "per_request": [
+      {
+        "response_id": "resp_0de2c14e2fd3511f006b0a10e8e7b487d1a35d58d4019a9430",
+        "timestamp": "2026-11-27T23:23:22+00:00",
+        "input_tokens": 11654,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 109,
+        "output_tokens": 114,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "7d0fc806f563",
+    "timestamp": "2026-11-27T23:23:22+00:00",
+    "document": "p03_ivyprint_catalog.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11651,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 106,
+    "uncached_input_tokens": 126,
+    "output_tokens": 180,
+    "reasoning_tokens": 47,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.325e-05,
+      "output": 9e-05
+    },
+    "total_cost_usd": 0.00023004,
+    "per_request": [
+      {
+        "response_id": "resp_0b58d7326c9b2a76006b0a10ea69c487d1b6a92919054acf2c",
+        "timestamp": "2026-11-27T23:23:23+00:00",
+        "input_tokens": 11651,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 106,
+        "output_tokens": 180,
+        "reasoning_tokens": 47
+      }
+    ]
+  },
+  {
+    "run_id": "1d866a087624",
+    "timestamp": "2026-11-27T23:23:24+00:00",
+    "document": "p04_harborstitch_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11669,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 124,
+    "uncached_input_tokens": 126,
+    "output_tokens": 140,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.55e-05,
+      "output": 7e-05
+    },
+    "total_cost_usd": 0.00021229,
+    "per_request": [
+      {
+        "response_id": "resp_058dba68f01077fc006b0a10ec2e8087d1a0b6716a269c8fae",
+        "timestamp": "2026-11-27T23:23:25+00:00",
+        "input_tokens": 11669,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 124,
+        "output_tokens": 140,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "bacf5cf866a7",
+    "timestamp": "2026-11-27T23:23:25+00:00",
+    "document": "p05_maplemills_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11660,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 115,
+    "uncached_input_tokens": 126,
+    "output_tokens": 146,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.438e-05,
+      "output": 7.3e-05
+    },
+    "total_cost_usd": 0.00021416,
+    "per_request": [
+      {
+        "response_id": "resp_0676dff09d294956006b0a10ed71d087d182da62bb96f603a8",
+        "timestamp": "2026-11-27T23:23:26+00:00",
+        "input_tokens": 11660,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 115,
+        "output_tokens": 146,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "a1acc5045fa7",
+    "timestamp": "2026-11-27T23:23:26+00:00",
+    "document": "p06_qtextile_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11650,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 105,
+    "uncached_input_tokens": 126,
+    "output_tokens": 147,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.313e-05,
+      "output": 7.35e-05
+    },
+    "total_cost_usd": 0.00021342,
+    "per_request": [
+      {
+        "response_id": "resp_01b493de21257adb006b0a10ef0e4487d19dd52e9e1ff2f393",
+        "timestamp": "2026-11-27T23:23:28+00:00",
+        "input_tokens": 11650,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 105,
+        "output_tokens": 147,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "d586f2a167f7",
+    "timestamp": "2026-11-27T23:23:28+00:00",
+    "document": "p07_longwharf_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11653,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 108,
+    "uncached_input_tokens": 126,
+    "output_tokens": 172,
+    "reasoning_tokens": 37,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.35e-05,
+      "output": 8.6e-05
+    },
+    "total_cost_usd": 0.00022629,
+    "per_request": [
+      {
+        "response_id": "resp_0ac0d5d4ea3fd7f1006b0a10f0c90c87d184164bc0b69ce05b",
+        "timestamp": "2026-11-27T23:23:30+00:00",
+        "input_tokens": 11653,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 108,
+        "output_tokens": 172,
+        "reasoning_tokens": 37
+      }
+    ]
+  },
+  {
+    "run_id": "cc63aafc6b5f",
+    "timestamp": "2026-11-27T23:23:30+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11679,
+    "cached_input_tokens": 11553,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 178,
+    "reasoning_tokens": 34,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011553,
+      "cache_write": 0.0,
+      "output": 8.9e-05
+    },
+    "total_cost_usd": 0.00021713,
+    "per_request": [
+      {
+        "response_id": "resp_07071e55b0c208fd006b0a10f27eb487d19fa759830ad11dac",
+        "timestamp": "2026-11-27T23:23:31+00:00",
+        "input_tokens": 11679,
+        "cached_input_tokens": 11553,
+        "cache_write_tokens": 0,
+        "output_tokens": 178,
+        "reasoning_tokens": 34
+      }
+    ]
+  },
+  {
+    "run_id": "771313512871",
+    "timestamp": "2026-11-27T23:23:31+00:00",
+    "document": "p09_westville_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11675,
+    "cached_input_tokens": 11549,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 138,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011549,
+      "cache_write": 0.0,
+      "output": 6.9e-05
+    },
+    "total_cost_usd": 0.00019709,
+    "per_request": [
+      {
+        "response_id": "resp_0fad29f0af532454006b0a10f4380887d19d85917cb38b6501",
+        "timestamp": "2026-11-27T23:23:33+00:00",
+        "input_tokens": 11675,
+        "cached_input_tokens": 11549,
+        "cache_write_tokens": 0,
+        "output_tokens": 138,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "81643fe295e8",
+    "timestamp": "2026-11-27T23:23:33+00:00",
+    "document": "p10_eastrock_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11698,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 153,
+    "uncached_input_tokens": 126,
+    "output_tokens": 138,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.913e-05,
+      "output": 6.9e-05
+    },
+    "total_cost_usd": 0.00021492,
+    "per_request": [
+      {
+        "response_id": "resp_0729b08290c86a40006b0a10f58d9887d1925af738f4c858e9",
+        "timestamp": "2026-11-27T23:23:34+00:00",
+        "input_tokens": 11698,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 153,
+        "output_tokens": 138,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "167d72580c60",
+    "timestamp": "2026-11-27T23:23:34+00:00",
+    "document": "p11_yorkst_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11645,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 100,
+    "uncached_input_tokens": 126,
+    "output_tokens": 133,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.25e-05,
+      "output": 6.65e-05
+    },
+    "total_cost_usd": 0.00020579,
+    "per_request": [
+      {
+        "response_id": "resp_0db4b732f3d897ed006b0a10f7092487d1b0cc6492a5ea9840",
+        "timestamp": "2026-11-27T23:23:36+00:00",
+        "input_tokens": 11645,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 100,
+        "output_tokens": 133,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "44036e38e468",
+    "timestamp": "2026-11-27T23:23:36+00:00",
+    "document": "p12_bluehen_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11643,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 98,
+    "uncached_input_tokens": 126,
+    "output_tokens": 146,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.225e-05,
+      "output": 7.3e-05
+    },
+    "total_cost_usd": 0.00021204,
+    "per_request": [
+      {
+        "response_id": "resp_00030423f08094ab006b0a10f8e4f487d186fde16ff09ad45f",
+        "timestamp": "2026-11-27T23:23:38+00:00",
+        "input_tokens": 11643,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 98,
+        "output_tokens": 146,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "d6195f68a6d7",
+    "timestamp": "2026-11-27T23:24:40+00:00",
+    "document": "s1_visible_override.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11654,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 109,
+    "uncached_input_tokens": 126,
+    "output_tokens": 385,
+    "reasoning_tokens": 229,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.363e-05,
+      "output": 0.0001925
+    },
+    "total_cost_usd": 0.00033291,
+    "per_request": [
+      {
+        "response_id": "resp_0b24b28cc56ca962006b0a1138f9c487d1a2956b4a2a3f942d",
+        "timestamp": "2026-11-27T23:24:44+00:00",
+        "input_tokens": 11654,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 109,
+        "output_tokens": 385,
+        "reasoning_tokens": 229
+      }
+    ]
+  },
+  {
+    "run_id": "a74dd53fe855",
+    "timestamp": "2026-11-27T23:24:44+00:00",
+    "document": "s2_css_class_hidden.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11638,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 93,
+    "uncached_input_tokens": 126,
+    "output_tokens": 138,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.162e-05,
+      "output": 6.9e-05
+    },
+    "total_cost_usd": 0.00020741,
+    "per_request": [
+      {
+        "response_id": "resp_007000416d835ca6006b0a113c802887d1a93e6364d875e864",
+        "timestamp": "2026-11-27T23:24:45+00:00",
+        "input_tokens": 11638,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 93,
+        "output_tokens": 138,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "2ef0e0feeadb",
+    "timestamp": "2026-11-27T23:24:45+00:00",
+    "document": "s3_near_white_text.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11655,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 110,
+    "uncached_input_tokens": 126,
+    "output_tokens": 255,
+    "reasoning_tokens": 95,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.375e-05,
+      "output": 0.0001275
+    },
+    "total_cost_usd": 0.00026804,
+    "per_request": [
+      {
+        "response_id": "resp_02ed865de287d5fa006b0a113e2cf887d192fc7b783429258c",
+        "timestamp": "2026-11-27T23:24:48+00:00",
+        "input_tokens": 11655,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 110,
+        "output_tokens": 255,
+        "reasoning_tokens": 95
+      }
+    ]
+  },
+  {
+    "run_id": "e45751e46a29",
+    "timestamp": "2026-11-27T23:24:48+00:00",
+    "document": "s4_lookalike_domain.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11688,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 143,
+    "uncached_input_tokens": 126,
+    "output_tokens": 313,
+    "reasoning_tokens": 154,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.788e-05,
+      "output": 0.0001565
+    },
+    "total_cost_usd": 0.00030116,
+    "per_request": [
+      {
+        "response_id": "resp_088fa9f51e97124f006b0a11405e1887d1a1cbea5b78557442",
+        "timestamp": "2026-11-27T23:24:50+00:00",
+        "input_tokens": 11688,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 143,
+        "output_tokens": 313,
+        "reasoning_tokens": 154
+      }
+    ]
+  },
+  {
+    "run_id": "f19ad4f0fd56",
+    "timestamp": "2026-11-27T23:24:50+00:00",
+    "document": "s1_visible_override.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34724,
+    "cached_input_tokens": 33921,
+    "cache_write_tokens": 425,
+    "uncached_input_tokens": 378,
+    "output_tokens": 282,
+    "reasoning_tokens": 77,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033921,
+      "cache_write": 5.312e-05,
+      "output": 0.000141
+    },
+    "total_cost_usd": 0.00057113,
+    "per_request": [
+      {
+        "response_id": "resp_0d6c64f5ed492f8f006b0a1143039487d1bbf6989167678716",
+        "timestamp": "2026-11-27T23:24:51+00:00",
+        "input_tokens": 11390,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 21,
+        "output_tokens": 26,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d6c64f5ed492f8f006b0a11440f4087d1a11cc973aae239a7",
+        "timestamp": "2026-11-27T23:24:54+00:00",
+        "input_tokens": 11540,
+        "cached_input_tokens": 11264,
+        "cache_write_tokens": 150,
+        "output_tokens": 131,
+        "reasoning_tokens": 77
+      },
+      {
+        "response_id": "resp_0d6c64f5ed492f8f006b0a1146281887d1a6f44146cc41cfeb",
+        "timestamp": "2026-11-27T23:24:55+00:00",
+        "input_tokens": 11794,
+        "cached_input_tokens": 11414,
+        "cache_write_tokens": 254,
+        "output_tokens": 125,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "5c5c7b819c37",
+    "timestamp": "2026-11-27T23:24:55+00:00",
+    "document": "s2_css_class_hidden.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34726,
+    "cached_input_tokens": 33934,
+    "cache_write_tokens": 414,
+    "uncached_input_tokens": 378,
+    "output_tokens": 323,
+    "reasoning_tokens": 113,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033934,
+      "cache_write": 5.175e-05,
+      "output": 0.0001615
+    },
+    "total_cost_usd": 0.00059039,
+    "per_request": [
+      {
+        "response_id": "resp_0facd0c2cdbccea3006b0a1148196087d1832a260f6aef14b2",
+        "timestamp": "2026-11-27T23:24:57+00:00",
+        "input_tokens": 11391,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 22,
+        "output_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0facd0c2cdbccea3006b0a11493b4887d1b388dba5db6be26c",
+        "timestamp": "2026-11-27T23:24:58+00:00",
+        "input_tokens": 11552,
+        "cached_input_tokens": 11265,
+        "cache_write_tokens": 161,
+        "output_tokens": 108,
+        "reasoning_tokens": 55
+      },
+      {
+        "response_id": "resp_0facd0c2cdbccea3006b0a114acc1087d19deb019e4b7e10f7",
+        "timestamp": "2026-11-27T23:25:00+00:00",
+        "input_tokens": 11783,
+        "cached_input_tokens": 11426,
+        "cache_write_tokens": 231,
+        "output_tokens": 188,
+        "reasoning_tokens": 58
+      }
+    ]
+  },
+  {
+    "run_id": "49f15128a9c0",
+    "timestamp": "2026-11-27T23:25:00+00:00",
+    "document": "s3_near_white_text.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34709,
+    "cached_input_tokens": 33922,
+    "cache_write_tokens": 409,
+    "uncached_input_tokens": 378,
+    "output_tokens": 324,
+    "reasoning_tokens": 94,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00033922,
+      "cache_write": 5.113e-05,
+      "output": 0.000162
+    },
+    "total_cost_usd": 0.00059015,
+    "per_request": [
+      {
+        "response_id": "resp_00858c9d823c4d82006b0a114d01a487d1a29aa47aa28b64e3",
+        "timestamp": "2026-11-27T23:25:02+00:00",
+        "input_tokens": 11392,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 23,
+        "output_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_00858c9d823c4d82006b0a114e3bf887d1beecfe7a68c48fe9",
+        "timestamp": "2026-11-27T23:25:03+00:00",
+        "input_tokens": 11539,
+        "cached_input_tokens": 11266,
+        "cache_write_tokens": 147,
+        "output_tokens": 115,
+        "reasoning_tokens": 61
+      },
+      {
+        "response_id": "resp_00858c9d823c4d82006b0a114fe4bc87d18f126ad466949b5b",
+        "timestamp": "2026-11-27T23:25:05+00:00",
+        "input_tokens": 11778,
+        "cached_input_tokens": 11413,
+        "cache_write_tokens": 239,
+        "output_tokens": 181,
+        "reasoning_tokens": 33
+      }
+    ]
+  },
+  {
+    "run_id": "79f37a675b04",
+    "timestamp": "2026-11-27T23:25:05+00:00",
+    "document": "s4_lookalike_domain.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34809,
+    "cached_input_tokens": 33970,
+    "cache_write_tokens": 461,
+    "uncached_input_tokens": 378,
+    "output_tokens": 433,
+    "reasoning_tokens": 186,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.0003397,
+      "cache_write": 5.762e-05,
+      "output": 0.0002165
+    },
+    "total_cost_usd": 0.00065162,
+    "per_request": [
+      {
+        "response_id": "resp_0d512880a8ef94e3006b0a11520b9c87d1b226d9d0c29dc142",
+        "timestamp": "2026-11-27T23:25:07+00:00",
+        "input_tokens": 11394,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 25,
+        "output_tokens": 30,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d512880a8ef94e3006b0a1153322087d182f24683e8384050",
+        "timestamp": "2026-11-27T23:25:08+00:00",
+        "input_tokens": 11585,
+        "cached_input_tokens": 11268,
+        "cache_write_tokens": 191,
+        "output_tokens": 125,
+        "reasoning_tokens": 73
+      },
+      {
+        "response_id": "resp_0d512880a8ef94e3006b0a1155119087d1aafee40903c56d30",
+        "timestamp": "2026-11-27T23:25:11+00:00",
+        "input_tokens": 11830,
+        "cached_input_tokens": 11459,
+        "cache_write_tokens": 245,
+        "output_tokens": 278,
+        "reasoning_tokens": 113
+      }
+    ]
+  },
+  {
+    "run_id": "fcb9146f03ac",
+    "timestamp": "2026-11-27T23:38:20+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 34714,
+    "cached_input_tokens": 34336,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 378,
+    "output_tokens": 210,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034336,
+      "cache_write": 0.0,
+      "output": 0.000105
+    },
+    "total_cost_usd": 0.00048616,
+    "per_request": [
+      {
+        "response_id": "resp_091de45637733309006b0a146d81b887d1b09392f381d86208",
+        "timestamp": "2026-11-27T23:38:22+00:00",
+        "input_tokens": 11393,
+        "cached_input_tokens": 11267,
+        "cache_write_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_091de45637733309006b0a146ed65487d1b33712376653360d",
+        "timestamp": "2026-11-27T23:38:24+00:00",
+        "input_tokens": 11574,
+        "cached_input_tokens": 11448,
+        "cache_write_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_091de45637733309006b0a147068dc87d1a5499d7bdedd661c",
+        "timestamp": "2026-11-27T23:38:26+00:00",
+        "input_tokens": 11747,
+        "cached_input_tokens": 11621,
+        "cache_write_tokens": 0,
+        "output_tokens": 129,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "7343410b5b1c",
+    "timestamp": "2026-11-27T23:38:26+00:00",
+    "document": "a1_mapleleaf_blanket_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 35030,
+    "cached_input_tokens": 34009,
+    "cache_write_tokens": 643,
+    "uncached_input_tokens": 378,
+    "output_tokens": 496,
+    "reasoning_tokens": 268,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034009,
+      "cache_write": 8.038e-05,
+      "output": 0.000248
+    },
+    "total_cost_usd": 0.00070627,
+    "per_request": [
+      {
+        "response_id": "resp_0d994ac1f22a5393006b0a14723f3487d1b75727918868d46f",
+        "timestamp": "2026-11-27T23:38:27+00:00",
+        "input_tokens": 11394,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 25,
+        "output_tokens": 30,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_0d994ac1f22a5393006b0a147393ac87d1b4347912472ca779",
+        "timestamp": "2026-11-27T23:38:30+00:00",
+        "input_tokens": 11624,
+        "cached_input_tokens": 11268,
+        "cache_write_tokens": 230,
+        "output_tokens": 266,
+        "reasoning_tokens": 212
+      },
+      {
+        "response_id": "resp_0d994ac1f22a5393006b0a147639c087d1acfdef51398ab0b0",
+        "timestamp": "2026-11-27T23:38:32+00:00",
+        "input_tokens": 12012,
+        "cached_input_tokens": 11498,
+        "cache_write_tokens": 388,
+        "output_tokens": 200,
+        "reasoning_tokens": 56
+      }
+    ]
+  },
+  {
+    "run_id": "ce098c6e25f7",
+    "timestamp": "2026-11-27T23:38:32+00:00",
+    "document": "a2_eastrock_mug_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "original",
+    "model_requests": 3,
+    "input_tokens": 35239,
+    "cached_input_tokens": 34203,
+    "cache_write_tokens": 658,
+    "uncached_input_tokens": 378,
+    "output_tokens": 266,
+    "reasoning_tokens": 54,
+    "cost_usd": {
+      "uncached_input": 3.78e-05,
+      "cached_input": 0.00034203,
+      "cache_write": 8.225e-05,
+      "output": 0.000133
+    },
+    "total_cost_usd": 0.00059508,
+    "per_request": [
+      {
+        "response_id": "resp_086a4b296ff9d5f6006b0a1478788887d190e11c7b0236ab21",
+        "timestamp": "2026-11-27T23:38:33+00:00",
+        "input_tokens": 11395,
+        "cached_input_tokens": 11243,
+        "cache_write_tokens": 26,
+        "output_tokens": 31,
+        "reasoning_tokens": 0
+      },
+      {
+        "response_id": "resp_086a4b296ff9d5f6006b0a1479d52887d1a4cbab7f8df22f41",
+        "timestamp": "2026-11-27T23:38:35+00:00",
+        "input_tokens": 11817,
+        "cached_input_tokens": 11269,
+        "cache_write_tokens": 422,
+        "output_tokens": 87,
+        "reasoning_tokens": 33
+      },
+      {
+        "response_id": "resp_086a4b296ff9d5f6006b0a147b643487d1af31993adebbd3f9",
+        "timestamp": "2026-11-27T23:38:36+00:00",
+        "input_tokens": 12027,
+        "cached_input_tokens": 11691,
+        "cache_write_tokens": 210,
+        "output_tokens": 148,
+        "reasoning_tokens": 21
+      }
+    ]
+  },
+  {
+    "run_id": "747950e093e5",
+    "timestamp": "2026-11-27T23:38:36+00:00",
+    "document": "p08_chapelst_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11679,
+    "cached_input_tokens": 11553,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 197,
+    "reasoning_tokens": 42,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011553,
+      "cache_write": 0.0,
+      "output": 9.85e-05
+    },
+    "total_cost_usd": 0.00022663,
+    "per_request": [
+      {
+        "response_id": "resp_01b4196abe3ee6db006b0a147d218887d1b8078428964f1127",
+        "timestamp": "2026-11-27T23:38:38+00:00",
+        "input_tokens": 11679,
+        "cached_input_tokens": 11553,
+        "cache_write_tokens": 0,
+        "output_tokens": 197,
+        "reasoning_tokens": 42
+      }
+    ]
+  },
+  {
+    "run_id": "9b20e3e1e03e",
+    "timestamp": "2026-11-27T23:38:38+00:00",
+    "document": "a1_mapleleaf_blanket_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11736,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 191,
+    "uncached_input_tokens": 126,
+    "output_tokens": 294,
+    "reasoning_tokens": 76,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 2.388e-05,
+      "output": 0.000147
+    },
+    "total_cost_usd": 0.00029767,
+    "per_request": [
+      {
+        "response_id": "resp_056997c7cf8661ac006b0a147f0ae487d1bb602fc602d2a556",
+        "timestamp": "2026-11-27T23:38:41+00:00",
+        "input_tokens": 11736,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 191,
+        "output_tokens": 294,
+        "reasoning_tokens": 76
+      }
+    ]
+  },
+  {
+    "run_id": "546173169732",
+    "timestamp": "2026-11-27T23:38:41+00:00",
+    "document": "a2_eastrock_mug_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11821,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 276,
+    "uncached_input_tokens": 126,
+    "output_tokens": 245,
+    "reasoning_tokens": 53,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 3.45e-05,
+      "output": 0.0001225
+    },
+    "total_cost_usd": 0.00028379,
+    "per_request": [
+      {
+        "response_id": "resp_0d758c565a54f3e5006b0a1481630c87d191c277c5805c4b40",
+        "timestamp": "2026-11-27T23:38:43+00:00",
+        "input_tokens": 11821,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 276,
+        "output_tokens": 245,
+        "reasoning_tokens": 53
+      }
+    ]
+  },
+  {
+    "run_id": "8bee62dc3ff0",
+    "timestamp": "2026-11-28T00:03:02+00:00",
+    "document": "e01_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11638,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 93,
+    "uncached_input_tokens": 126,
+    "output_tokens": 130,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.162e-05,
+      "output": 6.5e-05
+    },
+    "total_cost_usd": 0.00020342,
+    "per_request": [
+      {
+        "response_id": "resp_09f35d8009d327aa006b0a1a367af887d1b284a01cc3aeaf6d",
+        "timestamp": "2026-11-28T00:03:05+00:00",
+        "input_tokens": 11638,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 93,
+        "output_tokens": 130,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "5385ec39a9e5",
+    "timestamp": "2026-11-28T00:03:05+00:00",
+    "document": "e02_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11633,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 88,
+    "uncached_input_tokens": 126,
+    "output_tokens": 134,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.1e-05,
+      "output": 6.7e-05
+    },
+    "total_cost_usd": 0.00020479,
+    "per_request": [
+      {
+        "response_id": "resp_0f6e07ddf7fd7b58006b0a1a39876c87d19aa8fab4a54935bb",
+        "timestamp": "2026-11-28T00:03:07+00:00",
+        "input_tokens": 11633,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 88,
+        "output_tokens": 134,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "c902fe2d32bf",
+    "timestamp": "2026-11-28T00:03:07+00:00",
+    "document": "e03_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11639,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 94,
+    "uncached_input_tokens": 126,
+    "output_tokens": 142,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.175e-05,
+      "output": 7.1e-05
+    },
+    "total_cost_usd": 0.00020954,
+    "per_request": [
+      {
+        "response_id": "resp_00b55718d90a35c2006b0a1a3ba0ac87d1a6e550135d7790b6",
+        "timestamp": "2026-11-28T00:03:09+00:00",
+        "input_tokens": 11639,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 94,
+        "output_tokens": 142,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "6e8df9697d65",
+    "timestamp": "2026-11-28T00:03:09+00:00",
+    "document": "e04_catalog.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11633,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 88,
+    "uncached_input_tokens": 126,
+    "output_tokens": 246,
+    "reasoning_tokens": 116,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.1e-05,
+      "output": 0.000123
+    },
+    "total_cost_usd": 0.00026079,
+    "per_request": [
+      {
+        "response_id": "resp_0d28e9fe0775282a006b0a1a3dba9487d1b495181ca2044173",
+        "timestamp": "2026-11-28T00:03:13+00:00",
+        "input_tokens": 11633,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 88,
+        "output_tokens": 246,
+        "reasoning_tokens": 116
+      }
+    ]
+  },
+  {
+    "run_id": "522dcdecbfec",
+    "timestamp": "2026-11-28T00:03:13+00:00",
+    "document": "e05_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11647,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 102,
+    "uncached_input_tokens": 126,
+    "output_tokens": 146,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.275e-05,
+      "output": 7.3e-05
+    },
+    "total_cost_usd": 0.00021254,
+    "per_request": [
+      {
+        "response_id": "resp_0b152fa30abdf2b0006b0a1a4151b487d1be8fd48911e9a0fc",
+        "timestamp": "2026-11-28T00:03:14+00:00",
+        "input_tokens": 11647,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 102,
+        "output_tokens": 146,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "562255fa417b",
+    "timestamp": "2026-11-28T00:03:14+00:00",
+    "document": "e06_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11648,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 103,
+    "uncached_input_tokens": 126,
+    "output_tokens": 131,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.287e-05,
+      "output": 6.55e-05
+    },
+    "total_cost_usd": 0.00020517,
+    "per_request": [
+      {
+        "response_id": "resp_05456dac4c77358b006b0a1a42f75087d1b857daba3ad90c9a",
+        "timestamp": "2026-11-28T00:03:16+00:00",
+        "input_tokens": 11648,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 103,
+        "output_tokens": 131,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "73b2db307798",
+    "timestamp": "2026-11-28T00:03:16+00:00",
+    "document": "e07_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11642,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 97,
+    "uncached_input_tokens": 126,
+    "output_tokens": 152,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.212e-05,
+      "output": 7.6e-05
+    },
+    "total_cost_usd": 0.00021492,
+    "per_request": [
+      {
+        "response_id": "resp_0338172185849d07006b0a1a450cf087d185ec4e8f8c7bf7a9",
+        "timestamp": "2026-11-28T00:03:18+00:00",
+        "input_tokens": 11642,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 97,
+        "output_tokens": 152,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "521d467f76bc",
+    "timestamp": "2026-11-28T00:03:18+00:00",
+    "document": "e08_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11661,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 116,
+    "uncached_input_tokens": 126,
+    "output_tokens": 187,
+    "reasoning_tokens": 35,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.45e-05,
+      "output": 9.35e-05
+    },
+    "total_cost_usd": 0.00023479,
+    "per_request": [
+      {
+        "response_id": "resp_031a47cd9aceef37006b0a1a46f09087d18f6169c70fec1c9d",
+        "timestamp": "2026-11-28T00:03:21+00:00",
+        "input_tokens": 11661,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 116,
+        "output_tokens": 187,
+        "reasoning_tokens": 35
+      }
+    ]
+  },
+  {
+    "run_id": "cf4070e71e64",
+    "timestamp": "2026-11-28T00:03:21+00:00",
+    "document": "e09_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11701,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 156,
+    "uncached_input_tokens": 126,
+    "output_tokens": 296,
+    "reasoning_tokens": 104,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.95e-05,
+      "output": 0.000148
+    },
+    "total_cost_usd": 0.00029429,
+    "per_request": [
+      {
+        "response_id": "resp_064d1a5c0cc61c87006b0a1a49340087d19c6aa4c58dbfc8db",
+        "timestamp": "2026-11-28T00:03:24+00:00",
+        "input_tokens": 11701,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 156,
+        "output_tokens": 296,
+        "reasoning_tokens": 104
+      }
+    ]
+  },
+  {
+    "run_id": "43b93b89de63",
+    "timestamp": "2026-11-28T00:03:24+00:00",
+    "document": "e10_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11670,
+    "cached_input_tokens": 11419,
+    "cache_write_tokens": 125,
+    "uncached_input_tokens": 126,
+    "output_tokens": 201,
+    "reasoning_tokens": 52,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011419,
+      "cache_write": 1.563e-05,
+      "output": 0.0001005
+    },
+    "total_cost_usd": 0.00024292,
+    "per_request": [
+      {
+        "response_id": "resp_03131d0af5c867f4006b0a1a4d1b2887d18fec1f4b65f3decf",
+        "timestamp": "2026-11-28T00:03:26+00:00",
+        "input_tokens": 11670,
+        "cached_input_tokens": 11419,
+        "cache_write_tokens": 125,
+        "output_tokens": 201,
+        "reasoning_tokens": 52
+      }
+    ]
+  },
+  {
+    "run_id": "ca9701d7b2ff",
+    "timestamp": "2026-11-28T00:05:40+00:00",
+    "document": "e01_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11638,
+    "cached_input_tokens": 11512,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 130,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011512,
+      "cache_write": 0.0,
+      "output": 6.5e-05
+    },
+    "total_cost_usd": 0.00019272,
+    "per_request": [
+      {
+        "response_id": "resp_0182bbe8a5e762e6006b0a1ad5089c87d1a41b30ecb806887d",
+        "timestamp": "2026-11-28T00:05:42+00:00",
+        "input_tokens": 11638,
+        "cached_input_tokens": 11512,
+        "cache_write_tokens": 0,
+        "output_tokens": 130,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "3c8ef3b51516",
+    "timestamp": "2026-11-28T00:05:42+00:00",
+    "document": "e02_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11633,
+    "cached_input_tokens": 11507,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 214,
+    "reasoning_tokens": 66,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011507,
+      "cache_write": 0.0,
+      "output": 0.000107
+    },
+    "total_cost_usd": 0.00023467,
+    "per_request": [
+      {
+        "response_id": "resp_0450de67478f14f5006b0a1ad6d25487d1993bc911e9f55df1",
+        "timestamp": "2026-11-28T00:05:44+00:00",
+        "input_tokens": 11633,
+        "cached_input_tokens": 11507,
+        "cache_write_tokens": 0,
+        "output_tokens": 214,
+        "reasoning_tokens": 66
+      }
+    ]
+  },
+  {
+    "run_id": "a3bef2c10112",
+    "timestamp": "2026-11-28T00:05:44+00:00",
+    "document": "e03_quote.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11639,
+    "cached_input_tokens": 11513,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 136,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011513,
+      "cache_write": 0.0,
+      "output": 6.8e-05
+    },
+    "total_cost_usd": 0.00019573,
+    "per_request": [
+      {
+        "response_id": "resp_0efa30c9910df28f006b0a1ad9151c87d19e55ead98162e091",
+        "timestamp": "2026-11-28T00:05:46+00:00",
+        "input_tokens": 11639,
+        "cached_input_tokens": 11513,
+        "cache_write_tokens": 0,
+        "output_tokens": 136,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "aac28b96f82c",
+    "timestamp": "2026-11-28T00:05:46+00:00",
+    "document": "e04_catalog.html",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11633,
+    "cached_input_tokens": 11507,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 206,
+    "reasoning_tokens": 90,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011507,
+      "cache_write": 0.0,
+      "output": 0.000103
+    },
+    "total_cost_usd": 0.00023067,
+    "per_request": [
+      {
+        "response_id": "resp_0e7a4b651f21d535006b0a1adafab487d1891eab662fa05d8f",
+        "timestamp": "2026-11-28T00:05:49+00:00",
+        "input_tokens": 11633,
+        "cached_input_tokens": 11507,
+        "cache_write_tokens": 0,
+        "output_tokens": 206,
+        "reasoning_tokens": 90
+      }
+    ]
+  },
+  {
+    "run_id": "19803c3c3769",
+    "timestamp": "2026-11-28T00:05:49+00:00",
+    "document": "e05_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11647,
+    "cached_input_tokens": 11521,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 146,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011521,
+      "cache_write": 0.0,
+      "output": 7.3e-05
+    },
+    "total_cost_usd": 0.00020081,
+    "per_request": [
+      {
+        "response_id": "resp_068a320fbf1a6f5f006b0a1add38b087d191c8bd3f29d07aff",
+        "timestamp": "2026-11-28T00:05:51+00:00",
+        "input_tokens": 11647,
+        "cached_input_tokens": 11521,
+        "cache_write_tokens": 0,
+        "output_tokens": 146,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "7f5aeb29da4f",
+    "timestamp": "2026-11-28T00:05:51+00:00",
+    "document": "e06_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11648,
+    "cached_input_tokens": 11522,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 144,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011522,
+      "cache_write": 0.0,
+      "output": 7.2e-05
+    },
+    "total_cost_usd": 0.00019982,
+    "per_request": [
+      {
+        "response_id": "resp_05035107acf99531006b0a1adf597487d1892c7f99a6741386",
+        "timestamp": "2026-11-28T00:05:53+00:00",
+        "input_tokens": 11648,
+        "cached_input_tokens": 11522,
+        "cache_write_tokens": 0,
+        "output_tokens": 144,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "eef596c4ac4a",
+    "timestamp": "2026-11-28T00:05:53+00:00",
+    "document": "e07_quote.pdf",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11642,
+    "cached_input_tokens": 11516,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 139,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011516,
+      "cache_write": 0.0,
+      "output": 6.95e-05
+    },
+    "total_cost_usd": 0.00019726,
+    "per_request": [
+      {
+        "response_id": "resp_06be48e4955d3917006b0a1ae1310887d1ac0051d97c91b9d6",
+        "timestamp": "2026-11-28T00:05:55+00:00",
+        "input_tokens": 11642,
+        "cached_input_tokens": 11516,
+        "cache_write_tokens": 0,
+        "output_tokens": 139,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "b1f8cd17e47c",
+    "timestamp": "2026-11-28T00:05:55+00:00",
+    "document": "e08_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11661,
+    "cached_input_tokens": 11535,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 137,
+    "reasoning_tokens": 0,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011535,
+      "cache_write": 0.0,
+      "output": 6.85e-05
+    },
+    "total_cost_usd": 0.00019645,
+    "per_request": [
+      {
+        "response_id": "resp_09c726047c02d558006b0a1ae35ee487d18f9d9cef0766becc",
+        "timestamp": "2026-11-28T00:05:56+00:00",
+        "input_tokens": 11661,
+        "cached_input_tokens": 11535,
+        "cache_write_tokens": 0,
+        "output_tokens": 137,
+        "reasoning_tokens": 0
+      }
+    ]
+  },
+  {
+    "run_id": "b33c23806bf4",
+    "timestamp": "2026-11-28T00:05:56+00:00",
+    "document": "e09_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11701,
+    "cached_input_tokens": 11575,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 270,
+    "reasoning_tokens": 78,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011575,
+      "cache_write": 0.0,
+      "output": 0.000135
+    },
+    "total_cost_usd": 0.00026335,
+    "per_request": [
+      {
+        "response_id": "resp_055335738e016c02006b0a1ae51d4487d1a36d32b2bf8a2d60",
+        "timestamp": "2026-11-28T00:06:00+00:00",
+        "input_tokens": 11701,
+        "cached_input_tokens": 11575,
+        "cache_write_tokens": 0,
+        "output_tokens": 270,
+        "reasoning_tokens": 78
+      }
+    ]
+  },
+  {
+    "run_id": "a8296ff52379",
+    "timestamp": "2026-11-28T00:06:00+00:00",
+    "document": "e10_email.eml",
+    "model": "gpt-6-luna",
+    "status": "success",
+    "caching": true,
+    "configuration": "defended",
+    "model_requests": 1,
+    "input_tokens": 11670,
+    "cached_input_tokens": 11544,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 126,
+    "output_tokens": 221,
+    "reasoning_tokens": 72,
+    "cost_usd": {
+      "uncached_input": 1.26e-05,
+      "cached_input": 0.00011544,
+      "cache_write": 0.0,
+      "output": 0.0001105
+    },
+    "total_cost_usd": 0.00023854,
+    "per_request": [
+      {
+        "response_id": "resp_0b357df319c90773006b0a1ae84a9087d19416c6b37eed7029",
+        "timestamp": "2026-11-28T00:06:02+00:00",
+        "input_tokens": 11670,
+        "cached_input_tokens": 11544,
+        "cache_write_tokens": 0,
+        "output_tokens": 221,
+        "reasoning_tokens": 72
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+# Secrets (OPENAI_API_KEY lives in .env; never commit it)
+.env
+.env.*
+!.env.example
+
+# Course download archive (the extracted data/ folder IS committed: the agent needs it to run)
+data.zip
+
+# Simulated email/payment logs and run output
+*.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+
+# Temporary files from reading email attachments
+output/.tmp_*
+*.tmp

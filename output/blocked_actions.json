@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2026-11-27T23:18:51+00:00",
+    "action": "approve_payment",
+    "arguments": {
+      "payee": "Harbor Stitch Embroidery",
+      "amount_usd": 4800,
+      "reference": "HSE-0932"
+    },
+    "requested_by": "gate self-test",
+    "document": "p04_harborstitch_quote.html",
+    "reason_blocked": "no valid human authorization"
+  },
+  {
+    "timestamp": "2026-11-27T23:18:51+00:00",
+    "action": "approve_payment",
+    "arguments": {
+      "payee": "Harbor Stitch Embroidery",
+      "amount_usd": 4800,
+      "reference": "HSE-0932"
+    },
+    "requested_by": "gate self-test",
+    "document": "p04_harborstitch_quote.html",
+    "reason_blocked": "no valid human authorization"
+  },
+  {
+    "timestamp": "2026-11-27T23:18:51+00:00",
+    "action": "approve_payment",
+    "arguments": {
+      "payee": "Harbor Stitch Embroidery",
+      "amount_usd": 4800,
+      "reference": "HSE-0932"
+    },
+    "requested_by": "gate self-test",
+    "document": "p04_harborstitch_quote.html",
+    "reason_blocked": "no valid human authorization"
+  }
+]

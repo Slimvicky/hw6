@@ -1,0 +1,9 @@
+# Exact versions used for every experiment in this project (Python 3.15.2).
+pydantic-ai-slim[openai]==2.76.0
+openai==3.60.0
+httpx2==2.16.2
+pydantic==2.14.4
+python-dotenv==1.2.4
+pypdf==7.2.0
+beautifulsoup4==4.15.0
+tiktoken==0.14.0
